@@ -1,0 +1,141 @@
+entity,perspective,technology,measure,period,our_value,benchmark_id,benchmark,benchmark_value,ratio
+Africa,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.56,B02,"fastest national growth in history, median (Cherp et al.)",0.6,0.93
+Africa,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.56,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,0.7
+Africa,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.56,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,0.4
+Africa,Global,solar,"Gain in share of electricity, points per year (3-year mean)",2022-2024,0.504,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.19
+Africa,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.183,B01,"fastest national growth in history, median (Cherp et al.)",0.8,0.23
+Africa,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.183,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,0.17
+Africa,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.183,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,0.14
+Asia,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,1.314,B02,"fastest national growth in history, median (Cherp et al.)",0.6,2.19
+Asia,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,1.314,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,1.64
+Asia,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,1.314,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,0.94
+Asia,Global,solar,"Gain in share of electricity, points per year (3-year mean)",2022-2024,1.097,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.41
+Asia,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.761,B01,"fastest national growth in history, median (Cherp et al.)",0.8,0.95
+Asia,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.761,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,0.69
+Asia,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.761,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,0.59
+Australia,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,2.212,B02,"fastest national growth in history, median (Cherp et al.)",0.6,3.69
+Australia,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,2.212,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,2.76
+Australia,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,2.212,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,1.58
+Australia,Global,solar,"Gain in share of electricity, points per year (3-year mean)",2023-2025,1.945,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.72
+Australia,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.081,B01,"fastest national growth in history, median (Cherp et al.)",0.8,1.35
+Australia,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.081,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,0.98
+Australia,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.081,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,0.83
+Brazil,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,2.659,B02,"fastest national growth in history, median (Cherp et al.)",0.6,4.43
+Brazil,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,2.659,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,3.32
+Brazil,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,2.659,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,1.9
+Brazil,Global,solar,"Gain in share of electricity, points per year (3-year mean)",2023-2025,2.454,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.91
+Brazil,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.638,B01,"fastest national growth in history, median (Cherp et al.)",0.8,2.05
+Brazil,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.638,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,1.49
+Brazil,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.638,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,1.26
+China,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,2.453,B02,"fastest national growth in history, median (Cherp et al.)",0.6,4.09
+China,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,2.453,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,3.07
+China,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,2.453,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,1.75
+China,Global,solar,"Gain in share of electricity, points per year (3-year mean)",2023-2025,2.091,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.77
+China,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.238,B01,"fastest national growth in history, median (Cherp et al.)",0.8,1.55
+China,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.238,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,1.13
+China,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.238,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,0.95
+Europe,EU,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.196,B02,"fastest national growth in history, median (Cherp et al.)",0.6,1.99
+Europe,EU,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.196,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,1.5
+Europe,EU,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.196,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,0.85
+Europe,EU,solar,"Gain in share of electricity, points per year (3-year mean)",2023-2025,1.23,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.46
+Europe,EU,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.441,B01,"fastest national growth in history, median (Cherp et al.)",0.8,0.55
+Europe,EU,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.441,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,0.4
+Europe,EU,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.441,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,0.34
+European Union (27),EU,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.901,B02,"fastest national growth in history, median (Cherp et al.)",0.6,3.17
+European Union (27),EU,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.901,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,2.38
+European Union (27),EU,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.901,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,1.36
+European Union (27),EU,solar,"Gain in share of electricity, points per year (3-year mean)",2023-2025,1.861,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.69
+European Union (27),EU,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.702,B01,"fastest national growth in history, median (Cherp et al.)",0.8,0.88
+European Union (27),EU,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.702,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,0.64
+European Union (27),EU,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.702,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,0.54
+Germany,EU,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.956,B02,"fastest national growth in history, median (Cherp et al.)",0.6,3.26
+Germany,EU,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.956,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,2.45
+Germany,EU,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.956,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,1.4
+Germany,EU,solar,"Gain in share of electricity, points per year (3-year mean)",2023-2025,2.423,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.9
+Germany,EU,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.735,B01,"fastest national growth in history, median (Cherp et al.)",0.8,0.92
+Germany,EU,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.735,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,0.67
+Germany,EU,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.735,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,0.57
+India,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.639,B02,"fastest national growth in history, median (Cherp et al.)",0.6,2.73
+India,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.639,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,2.05
+India,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.639,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,1.17
+India,Global,solar,"Gain in share of electricity, points per year (3-year mean)",2023-2025,1.367,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.51
+India,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.56,B01,"fastest national growth in history, median (Cherp et al.)",0.8,0.7
+India,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.56,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,0.51
+India,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.56,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,0.43
+Middle East (Ember),Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.669,B02,"fastest national growth in history, median (Cherp et al.)",0.6,1.12
+Middle East (Ember),Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.669,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,0.84
+Middle East (Ember),Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.669,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,0.48
+Middle East (Ember),Global,solar,"Gain in share of electricity, points per year (3-year mean)",2023-2025,0.586,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.22
+Middle East (Ember),Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.034,B01,"fastest national growth in history, median (Cherp et al.)",0.8,0.04
+Middle East (Ember),Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.034,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,0.03
+Middle East (Ember),Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.034,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,0.03
+Netherlands,NL,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,3.072,B02,"fastest national growth in history, median (Cherp et al.)",0.6,5.12
+Netherlands,NL,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,3.072,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,3.84
+Netherlands,NL,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,3.072,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,2.19
+Netherlands,NL,solar,"Gain in share of electricity, points per year (3-year mean)",2023-2025,2.41,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.89
+Netherlands,NL,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,3.342,B01,"fastest national growth in history, median (Cherp et al.)",0.8,4.18
+Netherlands,NL,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,3.342,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,3.04
+Netherlands,NL,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,3.342,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,2.57
+North America,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.914,B02,"fastest national growth in history, median (Cherp et al.)",0.6,1.52
+North America,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.914,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,1.14
+North America,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.914,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,0.65
+North America,Global,solar,"Gain in share of electricity, points per year (3-year mean)",2022-2024,0.848,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.31
+North America,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.498,B01,"fastest national growth in history, median (Cherp et al.)",0.8,0.62
+North America,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.498,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,0.45
+North America,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.498,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,0.38
+Oceania,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,1.954,B02,"fastest national growth in history, median (Cherp et al.)",0.6,3.26
+Oceania,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,1.954,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,2.44
+Oceania,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,1.954,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,1.4
+Oceania,Global,solar,"Gain in share of electricity, points per year (3-year mean)",2022-2024,1.764,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.65
+Oceania,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.77,B01,"fastest national growth in history, median (Cherp et al.)",0.8,0.96
+Oceania,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.77,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,0.7
+Oceania,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.77,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,0.59
+Saudi Arabia,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.541,B02,"fastest national growth in history, median (Cherp et al.)",0.6,0.9
+Saudi Arabia,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.541,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,0.68
+Saudi Arabia,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.541,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,0.39
+Saudi Arabia,Global,solar,"Gain in share of electricity, points per year (3-year mean)",2022-2024,0.519,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.19
+Saudi Arabia,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.126,B01,"fastest national growth in history, median (Cherp et al.)",0.8,0.16
+Saudi Arabia,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.126,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,0.11
+Saudi Arabia,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,0.126,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,0.1
+South Africa,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.254,B02,"fastest national growth in history, median (Cherp et al.)",0.6,2.09
+South Africa,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.254,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,1.57
+South Africa,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.254,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,0.9
+South Africa,Global,solar,"Gain in share of electricity, points per year (3-year mean)",2023-2025,1.217,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.45
+South Africa,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.235,B01,"fastest national growth in history, median (Cherp et al.)",0.8,0.29
+South Africa,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.235,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,0.21
+South Africa,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.235,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,0.18
+South America,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,1.796,B02,"fastest national growth in history, median (Cherp et al.)",0.6,2.99
+South America,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,1.796,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,2.24
+South America,Global,solar,"Growth, percent of generation added per year (3-year mean)",2022-2024,1.796,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,1.28
+South America,Global,solar,"Gain in share of electricity, points per year (3-year mean)",2022-2024,1.688,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.63
+South America,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,1.122,B01,"fastest national growth in history, median (Cherp et al.)",0.8,1.4
+South America,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,1.122,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,1.02
+South America,Global,wind,"Growth, percent of generation added per year (3-year mean)",2022-2024,1.122,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,0.86
+United States,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.385,B02,"fastest national growth in history, median (Cherp et al.)",0.6,2.31
+United States,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.385,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,1.73
+United States,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.385,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,0.99
+United States,Global,solar,"Gain in share of electricity, points per year (3-year mean)",2023-2025,1.273,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.47
+United States,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.223,B01,"fastest national growth in history, median (Cherp et al.)",0.8,0.28
+United States,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.223,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,0.2
+United States,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.223,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,0.17
+World,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.555,B02,"fastest national growth in history, median (Cherp et al.)",0.6,2.59
+World,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.555,B07,"fastest national growth in history, median (Vinichenko et al.)",0.8,1.94
+World,Global,solar,"Growth, percent of generation added per year (3-year mean)",2023-2025,1.555,B04,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.4,1.11
+World,Global,solar,"Gain in share of electricity, points per year (3-year mean)",2023-2025,1.378,B22,gain every major region needs for the tripling pledge (Jakhmola et al.),2.7,0.51
+World,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.656,B01,"fastest national growth in history, median (Cherp et al.)",0.8,0.82
+World,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.656,B06,"fastest national growth in history, median (Vinichenko et al.)",1.1,0.6
+World,Global,wind,"Growth, percent of generation added per year (3-year mean)",2023-2025,0.656,B03,growth exceeded in half of the 1.5 C scenarios (Cherp et al.),1.3,0.5
+World,Global,solar,Share of electricity in 2030 if the last-year gain continues on a straight line,2025-2030,17.835,B14,median projection for 2030 (Jakhmola et al.),12.3,1.45
+World,Global,solar,Share of electricity in 2030 if the last-year gain continues on a straight line,2025-2030,17.835,B18,median of 1.5 C pathways for 2030,23.3,0.77
+World,Global,solar,Share of electricity in 2030 if the last-year gain continues on a straight line,2025-2030,17.835,B20,median of likely-below-2 C pathways for 2030,12.1,1.47
+World,Global,solar,Share of electricity in 2030 if the 3-year mean gain continues on a straight line,2025-2030,15.636,B14,median projection for 2030 (Jakhmola et al.),12.3,1.27
+World,Global,solar,Share of electricity in 2030 if the 3-year mean gain continues on a straight line,2025-2030,15.636,B18,median of 1.5 C pathways for 2030,23.3,0.67
+World,Global,solar,Share of electricity in 2030 if the 3-year mean gain continues on a straight line,2025-2030,15.636,B20,median of likely-below-2 C pathways for 2030,12.1,1.29
+World,Global,wind,Share of electricity in 2030 if the last-year gain continues on a straight line,2025-2030,10.669,B16,median projection for 2030 (Jakhmola et al.),13.4,0.8
+World,Global,wind,Share of electricity in 2030 if the last-year gain continues on a straight line,2025-2030,10.669,B19,median of 1.5 C pathways for 2030,21.0,0.51
+World,Global,wind,Share of electricity in 2030 if the last-year gain continues on a straight line,2025-2030,10.669,B21,median of likely-below-2 C pathways for 2030,12.0,0.89
+World,Global,wind,Share of electricity in 2030 if the 3-year mean gain continues on a straight line,2025-2030,10.624,B16,median projection for 2030 (Jakhmola et al.),13.4,0.79
+World,Global,wind,Share of electricity in 2030 if the 3-year mean gain continues on a straight line,2025-2030,10.624,B19,median of 1.5 C pathways for 2030,21.0,0.51
+World,Global,wind,Share of electricity in 2030 if the 3-year mean gain continues on a straight line,2025-2030,10.624,B21,median of likely-below-2 C pathways for 2030,12.0,0.89
+World,Global,renewables,Growth of renewable generation as a share of growth in total generation,2021-2024,57.013,B29,"share of demand growth met in 2020-2024 (Tong et al., preprint)",54.2,1.05
+World,Global,renewables,Growth of renewable generation as a share of growth in total generation,2025,100.803,B30,"share of demand growth needed in 2025-2030 (Tong et al., preprint)",130.0,0.78

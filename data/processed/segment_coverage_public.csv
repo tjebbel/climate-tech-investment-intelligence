@@ -1,0 +1,28 @@
+market_segment,segment_type,perspective,metrics_all,metrics_public,sources_public,series,timeline_points,clocks,academic_benchmarks
+Energy storage,core,NL,16,16,4,5,12,1,3
+Energy storage,core,EU,4,2,1,1,2,0,3
+Energy storage,core,Global,11,10,7,1,3,1,3
+Grid flexibility,core,NL,38,37,6,6,23,0,5
+Grid flexibility,core,EU,11,10,4,1,2,0,5
+Grid flexibility,core,Global,19,19,5,2,6,0,5
+Low-carbon industry,core,NL,10,10,6,1,4,1,6
+Low-carbon industry,core,EU,6,5,2,1,3,2,6
+Low-carbon industry,core,Global,8,8,3,0,0,1,6
+Renewable generation,core,NL,22,19,9,9,206,2,33
+Renewable generation,core,EU,32,25,11,10,483,3,33
+Renewable generation,core,Global,64,50,17,10,2132,6,33
+Energy software,core,NL,4,4,4,1,3,0,2
+Energy software,core,EU,12,12,5,0,0,1,2
+Energy software,core,Global,4,4,2,0,0,0,2
+Carbon management,core,NL,3,2,2,0,0,0,5
+Carbon management,core,EU,17,14,4,0,0,1,5
+Carbon management,core,Global,11,7,3,0,0,1,5
+Heat and electrification,supporting,NL,7,6,2,2,6,0,1
+Heat and electrification,supporting,EU,10,8,3,0,0,0,1
+Heat and electrification,supporting,Global,4,4,3,0,0,0,1
+Investment and finance,supporting,NL,1,0,0,0,0,0,3
+Investment and finance,supporting,EU,7,7,3,0,0,0,3
+Investment and finance,supporting,Global,18,12,1,0,0,0,3
+System context,supporting,NL,6,6,3,1,6,1,4
+System context,supporting,EU,5,5,2,0,0,1,4
+System context,supporting,Global,10,9,6,0,0,0,4

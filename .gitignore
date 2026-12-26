@@ -1,0 +1,26 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Office lock files and temp files
+~$*
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Tableau local caches (publish only public-safe extracts)
+*.twbx.lock
+*.hyper
+
+# Private or uncleared material: never commit
+private/
+*.private.*
+
+# Unfinished memo: rename without _draft to publish it
+memo/*_draft.md

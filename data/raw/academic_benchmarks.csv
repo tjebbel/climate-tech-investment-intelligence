@@ -1,0 +1,63 @@
+benchmark_id,lit_id,market_segment,scope,indicator,value,value_low,value_high,unit,period,compare_with,note
+B01,L05,Renewable generation,Countries (historical),Maximum growth of onshore wind,0.8,0.6,1.1,percent of electricity supply per year,historical,electricity_growth: wind_growth_3yr_mean,Median and interquartile range across countries
+B02,L05,Renewable generation,Countries (historical),Maximum growth of solar,0.6,0.4,0.9,percent of electricity supply per year,historical,electricity_growth: solar_growth_3yr_mean,Median and interquartile range across countries
+B03,L05,Renewable generation,Global (1.5 C scenarios),Wind growth exceeded in half of the 1.5 C scenarios,1.3,,,percent of electricity supply per year,scenario,electricity_growth: wind_growth_3yr_mean (World),
+B04,L05,Renewable generation,Global (1.5 C scenarios),Solar growth exceeded in half of the 1.5 C scenarios,1.4,,,percent of electricity supply per year,scenario,electricity_growth: solar_growth_3yr_mean (World),
+B05,L05,Renewable generation,Global (1.5 C scenarios),Solar growth exceeded in a quarter of the 1.5 C scenarios,3.3,,,percent of electricity supply per year,scenario,electricity_growth: solar_growth_3yr_mean (World),
+B06,L06,Renewable generation,Countries above 30 TWh (historical),Maximum growth of wind,1.1,0.6,1.7,percent of electricity supply per year,historical,electricity_growth: wind_growth_3yr_mean,Median and range given in the paper
+B07,L06,Renewable generation,Countries above 30 TWh (historical),Maximum growth of solar,0.8,0.5,1.3,percent of electricity supply per year,historical,electricity_growth: solar_growth_3yr_mean,Median and range given in the paper
+B08,L06,Renewable generation,Fastest country (Australia),Maximum growth of solar,2.3,,,percent of electricity supply per year,historical,electricity_growth: solar_growth_3yr_mean,Still accelerating when the paper was written
+B09,L06,Renewable generation,Fastest country (Portugal),Maximum growth of wind,2.9,,,percent of electricity supply per year,historical,electricity_growth: wind_growth_3yr_mean,
+B10,L06,Renewable generation,EU (REPowerEU plan),Wind growth implied by REPowerEU,2.6,,,percent of electricity supply per year,to 2030,electricity_growth: European Union (27),
+B11,L06,Renewable generation,EU (REPowerEU plan),Solar growth implied by REPowerEU,1.6,,,percent of electricity supply per year,to 2030,electricity_growth: European Union (27),
+B12,L06,Renewable generation,Asia (IPCC 1.5 C pathways),Solar growth in 1.5 C pathways,2.8,1.8,3.3,percent of electricity supply per year,scenario,"electricity_growth: Asia, China, India",
+B13,L06,Renewable generation,Asia (IPCC 1.5 C pathways),Wind growth in 1.5 C pathways,2.3,1.4,2.8,percent of electricity supply per year,scenario,"electricity_growth: Asia, China, India",
+B14,L07,Renewable generation,Global,"Solar PV share of electricity in 2030, median projection",12.3,10.6,14.8,percent of electricity generation,2030,electricity_growth: solar_share_elec (World),Interquartile range; 95th percentile about 18%
+B15,L07,Renewable generation,Global,"Solar PV share of electricity in 2050, median projection",20.8,14.5,29.0,percent of electricity generation,2050,electricity_growth: solar_share_elec (World),Interquartile range; 95th percentile about 47%
+B16,L07,Renewable generation,Global,"Onshore wind share of electricity in 2030, median projection",13.4,12.6,14.3,percent of electricity generation,2030,"electricity_growth: wind_share_elec (World, includes offshore)",Interquartile range; 95th percentile about 17%
+B17,L07,Renewable generation,Global,"Onshore wind share of electricity in 2050, median projection",25.6,20.5,33.7,percent of electricity generation,2050,"electricity_growth: wind_share_elec (World, includes offshore)",Interquartile range; 95th percentile about 47%
+B18,L07,Renewable generation,Global (IPCC 1.5 C pathways),"Solar share of electricity in 2030, median of 1.5 C pathways",23.3,,,percent of electricity generation,2030,electricity_growth: solar_share_elec (World),No or limited overshoot
+B19,L07,Renewable generation,Global (IPCC 1.5 C pathways),"Wind share of electricity in 2030, median of 1.5 C pathways",21.0,,,percent of electricity generation,2030,electricity_growth: wind_share_elec (World),No or limited overshoot
+B20,L07,Renewable generation,Global (IPCC 2 C pathways),"Solar share of electricity in 2030, median of likely-below-2 C pathways",12.1,,,percent of electricity generation,2030,electricity_growth: solar_share_elec (World),
+B21,L07,Renewable generation,Global (IPCC 2 C pathways),"Wind share of electricity in 2030, median of likely-below-2 C pathways",12.0,,,percent of electricity generation,2030,electricity_growth: wind_share_elec (World),
+B22,L07,Renewable generation,Major regions,Solar growth that every major region needs for the tripling pledge,2.7,,,percentage points of electricity share per year,to 2030,electricity_growth: solar_share_gain_pp,Lower bound: all major regions must exceed it
+B23,L07,Renewable generation,Global,Percentile of the COP28 tripling pledge in the projections,95,,,percentile,2030,clock C01,Near the 95th percentile
+B24,L07,Renewable generation,Global,Hindcast from 2015 data: solar share projected for 2023,4.8,3.6,6.3,percent of electricity generation,2023,"electricity_growth: solar_share_elec (World, 2023)",Actual 5.3% in the paper
+B25,L07,Renewable generation,Global,Hindcast from 2015 data: onshore wind share projected for 2023,7.8,7.1,8.8,percent of electricity generation,2023,"electricity_growth: wind_share_elec (World, 2023)",Actual 7.0% in the paper
+B26,L01,Renewable generation,Global,Mean yearly decline of solar PV cost in model projections,2.6,,,percent per year,2010-2020,,Actual decline about 15% a year; no projection above 6%
+B27,L08,Renewable generation,Global,Realised yearly growth of solar PV,38,,,percent per year,1998-2010,,The IEA expected 16-32% a year
+B28,L13,Renewable generation,Global,Solar share of electricity in 2050 without new policy,56,,,percent of electricity generation,2050,electricity_growth: solar_share_elec (World),Simulation baseline; fossil share falls from 62% to 21%
+B29,L36,Renewable generation,Global,Growth of renewable generation as a share of demand growth,54.2,,,percent,2020-2024,electricity_growth: renewables_added_twh and generation_added_twh (World),Preprint
+B30,L36,Renewable generation,Global,Growth of renewable generation needed as a share of demand growth,130,,,percent,2025-2030,electricity_growth: renewables_added_twh and generation_added_twh (World),Preprint; about 130%
+B31,L09,System context,United States (historical),Years for coal to reach 5% of energy supply,103,,,years,historical,,
+B32,L09,System context,United States (historical),Years for crude oil to reach 10% of energy supply,50,,,years,historical,,About 50 years
+B33,L10,System context,16 energy technologies,Average length of the formative phase,22,,,years,historical,,
+B34,L11,System context,Sectors and countries (historical),Fastest historical sector transition,30,,,years,historical,,About 30 years
+B35,L02,Low-carbon industry,Global,Share of electrolysis capacity announced for 2023 that was operating on time,7,,,percent,2023,clocks C10 and C16,"4.3 GW announced, 0.3 GW operating"
+B36,L02,Low-carbon industry,Global,"Electrolysis capacity needed in 2030, median of 1.5 C scenarios",350,,,GW,2030,clock C16,Pipeline 422 GW; 169 GW in integrated assessment model scenarios
+B37,L02,Low-carbon industry,Global,Subsidies needed to realise announced projects by 2030,1.3,,,USD trillion,to 2030,,About USD 0.3 trillion announced
+B38,L03,Low-carbon industry,EU,Probability of 100 GW of electrolysis by 2030 with conventional growth,0.2,,,percent,2030,clock C10,
+B39,L03,Low-carbon industry,EU,Breakthrough year of green hydrogen (median),2040,2036,2045,year,,clock C10,Interquartile range
+B40,L03,Low-carbon industry,Global,Breakthrough year of green hydrogen (median),2045,,,year,,clock C16,
+B41,L04,Carbon management,Global,Historical failure rate of planned CCS projects,88,,,percent,1972-2017,"metrics MM031, MM170, MM171",76% after adjusting for subsector
+B42,L04,Carbon management,Global,Feasible upper bound of CCS capacity in 2030,0.37,,,Gt CO2/yr,2030,metric MM031,Median 0.9 Gt a year in 1.5 C pathways (interquartile range 0.4-1.5)
+B43,L04,Carbon management,Global,Feasible CCS capacity in 2040,,0.95,4.3,Gt CO2/yr,2040,metric MM168,Range
+B44,L31,Carbon management,Global,Increase in failure risk per extra Mt a year of project capacity,50,,,percent,263 projects,,About half
+B45,L32,Carbon management,United States,Share of CCS projects that failed,80,,,percent,39 projects,,More than 80%
+B46,L14,Energy storage,Global,Yearly decline of lithium-ion cell price,13,,,percent per year,since 1991,"metrics MM001, MM107",Price down about 97%; learning rate about 20%
+B47,L15,Energy storage,Germany (stylised model),Cost-optimal storage at 80% renewables,462,,,GWh,model,clock C13,"35 GWh at 50% and 1,077 GWh at 90%"
+B48,L19,Energy storage,Germany (model),Storage needed in a fully renewable system,36,,,TWh,model,clock C13,
+B49,L23,Grid flexibility,United States,Capacity in interconnection queues,2600,,,GW,end 2023,series US_INTERCONNECTION_QUEUE_GW,"Against 1,280 GW installed"
+B50,L23,Grid flexibility,United States,Increase in time to connect over a decade,70,,,percent,,series US_INTERCONNECTION_WAIT_MONTHS,About 80% of requests withdrawn
+B51,L24,Grid flexibility,Netherlands,Waiting time for grid capacity,,7,10,years,2024,"metrics MM027, MM028","More than 10,000 parties waiting"
+B52,L28,Energy software,Households (trials and programmes),Typical participation in demand response,10,,,percent,review,"metrics MM115, MM117",Often 10% or less
+B53,L29,Energy software,Norway,Reduction in electricity use in high-price hours,2.92,,,percent,"3,746 households","metrics MM115, MM117",
+B54,L20,Heat and electrification,Global,Heat pumps needed by 2030 on the IEA net-zero path,600,,,million units,2030,"metrics MM016, MM129",177 million in 2020; about 253 million at the growth of 2020
+B55,L21,Investment and finance,United States,Share of cleantech companies funded after 2007 that failed to return capital,90,,,percent,2006-2011,"metrics MM005, MM006",More than 90%; over half of USD 25 billion lost
+B56,L25,Investment and finance,Africa,Loss of green electricity from region-specific cost of capital in a 2 C pathway,35,,,percent,scenario,clock C07,About 35%
+B57,L26,Investment and finance,Low- and middle-income countries,Financing share of the cost of renewable electricity,78,,,percent,,clock C07,"Up to 78%, against 37-39% in high-income countries"
+B58,L38,Renewable generation,United Kingdom,Change in offshore wind capital cost per MW per doubling of capacity,8.4,,,percent,2000-2023,clock C14,39 wind farms; costs rose
+B59,L42,Grid flexibility,Europe (over 900 transmission investments),"Lead time: transmission investments, average time to commissioning",14.1,,,years,16-year sample,lead_times; metrics MM199 and MM200,Preprint; official estimates assume 10 years; planning and permitting take over 70% of the time
+B60,L42,Grid flexibility,Europe (over 900 transmission investments),Share of transmission investments that are delayed,55,,,percent,16-year sample,,Preprint; average delay 4.7 years; nearly half of announced investments are cancelled
+B61,L41,Renewable generation,Australia,Lead time: solar projects started after 2016,41,19,75,months,2016-2023,lead_times; metrics MM201 and MM202,83 months for projects started before 2010; the range is minimum to maximum
+B62,L41,Renewable generation,Australia,Lead time: onshore wind projects started after 2016,53,20,85,months,2016-2023,lead_times; metrics MM201 and MM202,136 months for projects started before 2005; the range is minimum to maximum

@@ -1,0 +1,9 @@
+technology,cohort,countries,reached_5pct,median_years_1_to_5pct,countries_with_5yr_follow_up,reached_5pct_within_5yr,share_within_5yr_pct
+solar,1% reached by 2012,7,7,6.0,7,3,42.9
+solar,1% reached 2013-2017,21,20,7.0,21,5,23.8
+solar,1% reached 2018-2020,13,8,4.0,13,8,61.5
+solar,1% reached 2021 or later,12,2,1.5,0,0,
+wind,1% reached by 2012,27,24,8.0,27,6,22.2
+wind,1% reached 2013-2017,8,3,4.0,8,3,37.5
+wind,1% reached 2018-2020,3,1,1.0,3,1,33.3
+wind,1% reached 2021 or later,7,0,,0,0,

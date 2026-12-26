@@ -1,0 +1,33 @@
+geo,geo_label,nrg_bal,indicator,year,share_pct,flag,source_id
+EU27_2020,European Union (27),REN,Renewables share of gross final energy consumption,2010,14.405,,SRC088
+EU27_2020,European Union (27),REN,Renewables share of gross final energy consumption,2011,14.547,,SRC088
+EU27_2020,European Union (27),REN,Renewables share of gross final energy consumption,2012,16.002,,SRC088
+EU27_2020,European Union (27),REN,Renewables share of gross final energy consumption,2013,16.659,,SRC088
+EU27_2020,European Union (27),REN,Renewables share of gross final energy consumption,2014,17.416,,SRC088
+EU27_2020,European Union (27),REN,Renewables share of gross final energy consumption,2015,17.82,,SRC088
+EU27_2020,European Union (27),REN,Renewables share of gross final energy consumption,2016,17.978,,SRC088
+EU27_2020,European Union (27),REN,Renewables share of gross final energy consumption,2017,18.411,,SRC088
+EU27_2020,European Union (27),REN,Renewables share of gross final energy consumption,2018,19.096,,SRC088
+EU27_2020,European Union (27),REN,Renewables share of gross final energy consumption,2019,19.887,,SRC088
+EU27_2020,European Union (27),REN,Renewables share of gross final energy consumption,2020,22.038,,SRC088
+EU27_2020,European Union (27),REN,Renewables share of gross final energy consumption,2021,21.897,,SRC088
+EU27_2020,European Union (27),REN,Renewables share of gross final energy consumption,2022,23.003,,SRC088
+EU27_2020,European Union (27),REN,Renewables share of gross final energy consumption,2023,24.579,,SRC088
+EU27_2020,European Union (27),REN,Renewables share of gross final energy consumption,2024,25.241,,SRC088
+EU27_2020,European Union (27),REN,Renewables share of gross final energy consumption,2025,26.2,p,SRC088
+NL,Netherlands,REN,Renewables share of gross final energy consumption,2010,3.917,,SRC088
+NL,Netherlands,REN,Renewables share of gross final energy consumption,2011,4.524,,SRC088
+NL,Netherlands,REN,Renewables share of gross final energy consumption,2012,4.659,,SRC088
+NL,Netherlands,REN,Renewables share of gross final energy consumption,2013,4.691,,SRC088
+NL,Netherlands,REN,Renewables share of gross final energy consumption,2014,5.415,,SRC088
+NL,Netherlands,REN,Renewables share of gross final energy consumption,2015,5.714,,SRC088
+NL,Netherlands,REN,Renewables share of gross final energy consumption,2016,5.846,,SRC088
+NL,Netherlands,REN,Renewables share of gross final energy consumption,2017,6.507,,SRC088
+NL,Netherlands,REN,Renewables share of gross final energy consumption,2018,7.394,,SRC088
+NL,Netherlands,REN,Renewables share of gross final energy consumption,2019,8.886,,SRC088
+NL,Netherlands,REN,Renewables share of gross final energy consumption,2020,13.999,,SRC088
+NL,Netherlands,REN,Renewables share of gross final energy consumption,2021,13.117,,SRC088
+NL,Netherlands,REN,Renewables share of gross final energy consumption,2022,15.291,,SRC088
+NL,Netherlands,REN,Renewables share of gross final energy consumption,2023,17.588,,SRC088
+NL,Netherlands,REN,Renewables share of gross final energy consumption,2024,20.18,,SRC088
+NL,Netherlands,REN,Renewables share of gross final energy consumption,2025,22.7,p,SRC088

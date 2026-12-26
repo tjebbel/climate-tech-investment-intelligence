@@ -1,0 +1,47 @@
+geo,geo_label,siec,technology,year,capacity_mw,flag,source_id
+EU27_2020,European Union (27),RA320,offshore,2017,8790.5,,SRC111
+EU27_2020,European Union (27),RA320,offshore,2018,10525.2,,SRC111
+EU27_2020,European Union (27),RA320,offshore,2019,12058.6,,SRC111
+EU27_2020,European Union (27),RA320,offshore,2020,14524.499,,SRC111
+EU27_2020,European Union (27),RA320,offshore,2021,15139.299,,SRC111
+EU27_2020,European Union (27),RA320,offshore,2022,16140.199,,SRC111
+EU27_2020,European Union (27),RA320,offshore,2023,19126.893,,SRC111
+EU27_2020,European Union (27),RA320,offshore,2024,20688.593,,SRC111
+EU27_2020,European Union (27),RA310,onshore,2017,140121.785,,SRC111
+EU27_2020,European Union (27),RA310,onshore,2018,146687.278,,SRC111
+EU27_2020,European Union (27),RA310,onshore,2019,155098.702,,SRC111
+EU27_2020,European Union (27),RA310,onshore,2020,162467.328,,SRC111
+EU27_2020,European Union (27),RA310,onshore,2021,172686.095,,SRC111
+EU27_2020,European Union (27),RA310,onshore,2022,187568.454,,SRC111
+EU27_2020,European Union (27),RA310,onshore,2023,196700.991,,SRC111
+EU27_2020,European Union (27),RA310,onshore,2024,210457.586,,SRC111
+NL,Netherlands,RA320,offshore,2010,228,,SRC111
+NL,Netherlands,RA320,offshore,2011,228,,SRC111
+NL,Netherlands,RA320,offshore,2012,228,,SRC111
+NL,Netherlands,RA320,offshore,2013,228,,SRC111
+NL,Netherlands,RA320,offshore,2014,228,,SRC111
+NL,Netherlands,RA320,offshore,2015,357,,SRC111
+NL,Netherlands,RA320,offshore,2016,957,,SRC111
+NL,Netherlands,RA320,offshore,2017,957,,SRC111
+NL,Netherlands,RA320,offshore,2018,957,,SRC111
+NL,Netherlands,RA320,offshore,2019,957,,SRC111
+NL,Netherlands,RA320,offshore,2020,2459.5,,SRC111
+NL,Netherlands,RA320,offshore,2021,2459.5,,SRC111
+NL,Netherlands,RA320,offshore,2022,2569.5,,SRC111
+NL,Netherlands,RA320,offshore,2023,4109.5,,SRC111
+NL,Netherlands,RA320,offshore,2024,4747.5,,SRC111
+NL,Netherlands,RA310,onshore,2010,2009,,SRC111
+NL,Netherlands,RA310,onshore,2011,2088,,SRC111
+NL,Netherlands,RA310,onshore,2012,2205,,SRC111
+NL,Netherlands,RA310,onshore,2013,2485,,SRC111
+NL,Netherlands,RA310,onshore,2014,2637,,SRC111
+NL,Netherlands,RA310,onshore,2015,3033.84,,SRC111
+NL,Netherlands,RA310,onshore,2016,3300.12,,SRC111
+NL,Netherlands,RA310,onshore,2017,3245,,SRC111
+NL,Netherlands,RA310,onshore,2018,3436.11,,SRC111
+NL,Netherlands,RA310,onshore,2019,3527.158,,SRC111
+NL,Netherlands,RA310,onshore,2020,4188.375,,SRC111
+NL,Netherlands,RA310,onshore,2021,5186.02,,SRC111
+NL,Netherlands,RA310,onshore,2022,6130.609,,SRC111
+NL,Netherlands,RA310,onshore,2023,6692.118,,SRC111
+NL,Netherlands,RA310,onshore,2024,6954.818,,SRC111
