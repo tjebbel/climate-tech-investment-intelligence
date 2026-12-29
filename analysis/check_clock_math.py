@@ -106,4 +106,16 @@ sens, hist = B["build_clock_sensitivity"](eur, mp)
 ok(set(sens.pace_points_per_year) == {1.0} and set(sens.first_year_at_target) == {2030} and set(sens.share_in_target_year_pct) == {30.0}, "every window gives the same answer on a straight series")
 ok(set(hist.first_year_at_target) == {2030}, "and so does every earlier reading")
 
+# the clock calculation repeated on past data: solar adds exactly 2 TWh a year, wind doubles every year and then falls
+past = pd.DataFrame(dict(country="Testland", iso_code="TST", year=range(2009, 2017), electricity_generation=100.0,
+                         solar_electricity=[8.0, 10, 12, 14, 16, 18, 20, 22], wind_electricity=[1.0, 2, 4, 8, 16, 32, 64, 60]))
+past["solar_share_elec"], past["wind_share_elec"] = past.solar_electricity, past.wind_electricity
+cases, falling = B["build_backtest"](past, horizon=5, min_share=1.0, pace_years=1)
+q = cases.set_index(["technology", "start_year"])
+ok(q.actual_pct_of_straight_line[("solar", 2010)] == 100 and q.pace_multiple[("solar", 2010)] == 1, "steady additions match the straight line")
+ok(q.actual_pct_of_compound[("wind", 2010)] == 100 and q.straight_line_twh[("wind", 2010)] == 7, "steady doubling matches compound growth")
+ok(len(cases) == 4 and falling == {"solar": 0, "wind": 0}, "only years with a full five years of follow-up count")
+cases, falling = B["build_backtest"](past.assign(wind_electricity=[9.0, 8, 7, 6, 5, 4, 3, 2]), horizon=5, min_share=1.0, pace_years=1)
+ok(set(cases.technology) == {"solar"} and falling["wind"] == 2, "no case where generation had fallen")
+
 print(f"All {passed} checks passed.")

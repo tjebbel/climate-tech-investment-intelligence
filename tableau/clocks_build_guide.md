@@ -118,12 +118,13 @@ Each path stops when it reaches the target or in 2045, whichever comes first. A 
 
 A clock continues the recent pace; it is not a forecast. Say so on the dashboard, in one line under the title, for example: "Each clock asks one question: if the latest pace continues, when is the target reached?"
 
-Four clocks need their own note, in the tooltip or as an annotation:
+Five clocks need their own note, in the tooltip or as an annotation:
 
 | Clock | Note |
 |---|---|
 | Germany: smart meters 50% | The 50% is a Commission proposal of July 2026, not law; it counts final customers, the German figure counts metering points; member states below 30% would get an extension |
 | EU: emissions -55% | The EEA projects 54% by 2030 if all additional planned measures are carried out |
+| Netherlands: batteries 110 GWh | Counts batteries above 1 MWh. Growth of 154% in 2025 started from a very small base, so the compound year is a lower bound |
 | World: CO2 capture 1,024 Mt | A milestone in the IEA's net zero scenario, not a pledge |
 | World: electrolysers 350 GW and EU: electrolysers 40 GW | The straight-line year is far beyond 2100 because growth starts from a very small base |
 
@@ -135,19 +136,19 @@ With `Growth shape` on `Straight line`:
 |---|---|
 | On time or early | 3 |
 | Late | 4 |
-| Very late | 13 |
-| No pace known | 2 |
+| Very late | 14 |
+| No pace known | 1 |
 
 With `Growth shape` on `Compound`:
 
 | Status | Clocks |
 |---|---|
-| On time or early | 5 |
-| Late | 6 |
-| Very late | 9 |
-| No pace known | 2 |
+| On time or early | 6 |
+| Late | 7 |
+| Very late | 8 |
+| No pace known | 1 |
 
-Six clocks change status when you switch: World renewables 11,000 GW, World storage 1,500 GW, Africa renewables 300 GW, Netherlands emissions -55%, World electrolysers 350 GW and EU offshore wind 60 GW.
+Eight clocks change status when you switch: World renewables 11,000 GW, World storage 1,500 GW, Africa renewables 300 GW, Netherlands emissions -55%, Netherlands batteries 110 GWh, World electrolysers 350 GW, EU electrolysers 40 GW and EU offshore wind 60 GW.
 
 Spot checks (arrival year, straight line then compound):
 
@@ -165,7 +166,7 @@ Spot checks (arrival year, straight line then compound):
 
 If a value differs, the usual causes are a field read as text (step 1.2), an aggregation other than Average on a clock-level field, or a filter left on.
 
-These values hold for the data as committed on 25 December 2026 (22 public clocks). After a change in `data/raw`, rerun `python3 analysis/build_public_datasets.py` and reread the tables above from `transition_clocks_public.csv`.
+These values hold for the data as updated on 29 December 2026 (22 public clocks). After a change in `data/raw`, rerun `python3 analysis/build_public_datasets.py` and reread the tables above from `transition_clocks_public.csv`.
 
 ## 8. Iron Viz criteria this scene covers
 

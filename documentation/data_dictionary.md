@@ -88,6 +88,8 @@ All files are written by `analysis/build_public_datasets.py` and hold only rows 
 | milestone_cohorts_public.csv | One row per technology and adoption cohort | How many countries went from 1 to 5 percent, how fast, and how many did so within five years |
 | clock_sensitivity_public.csv | One row per renewable-share clock and pace window | Pace over 1, 3, 5 and 10 years, the share that pace gives in the target year and the first year at the target |
 | clock_history_public.csv | One row per renewable-share clock and year | What the clock would have said in each year since 2013 (3-year pace, today's target) |
+| method_backtest_public.csv | One row per country, technology and starting year | Past solar and wind generation: the recent pace, what the straight line and compound growth gave five years ahead (TWh), the actual figure as percent of both, and `pace_multiple`, the average yearly addition over those years divided by the recent pace |
+| method_backtest_summary_public.csv | One row per test and technology | `main` is the test used on the page, each `check` changes one setting. Medians, 10th and 90th percentiles, the 95% interval of the median (main test only), and the share of cases in which the pace at least doubled or rose five times |
 | lead_times_public.csv | One row per lead time | Every metric and benchmark whose name starts with `Lead time:`, with the value in years |
 | clock_paths_public.csv | One row per clock, path and year | Year-end values of three paths: `needed` (straight to the target), `straight line` and `compound` (recent pace continued, capped at the target), up to 2045 |
 | story_facts_public.csv | One row per headline sentence | A stable `fact_id`, the sentence, its value and the file and row it comes from |
@@ -108,7 +110,7 @@ All files are written by `analysis/build_public_datasets.py` and hold only rows 
 | arrival_year_external, years_late_external | Arrival year given by another source |
 | arrival_year_projection_high, arrival_year_projection_low | Arrival read off official projections (high and low end) |
 | arrival_year_earliest, arrival_year_latest, years_late_earliest, years_late_latest | Range over the estimates above |
-| shortfall_at_target_date_pct | Share of a target that was missing when its date passed |
+| shortfall_at_target_date_pct | Share of a target that was missing when its date passed; blank when the latest value is not from that date |
 | status | reached early, ahead or on time, depends on growth shape, late, very late or no pace data |
 | external_note, story_note, source_ids | Remarks and the sources of every metric used |
 

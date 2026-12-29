@@ -20,8 +20,8 @@ All files are in `data/processed` and contain only public sources.
 |---|---|---|
 | transition_clocks_public.csv | 22 | One row per clock: latest value, target, pace needed and achieved, arrival dates, status |
 | clock_paths_public.csv | 712 | Each clock year by year: the path needed, the straight line and the compound path. One line chart per clock without any calculation |
-| story_facts_public.csv | 49 | Headline sentences with their value, to check the text on the viz against |
-| timeline_public.csv | 2,891 | Every time series in long form: filter on `series_id` and `geography` |
+| story_facts_public.csv | 52 | Headline sentences with their value, to check the text on the viz against |
+| timeline_public.csv | 2,895 | Every time series in long form: filter on `series_id` and `geography` |
 | electricity_growth_public.csv | 462 | Solar and wind per region and year since 2000 |
 | academic_benchmarks_public.csv | 62 | Reference lines and bands with their citation |
 | country_growth_public.csv | 1,835 | Solar and wind growth per year for the 71 countries with at least 30 TWh of generation |
@@ -31,8 +31,8 @@ All files are in `data/processed` and contain only public sources.
 | clock_sensitivity_public.csv | 8 | The same two clocks with the pace measured over 1, 3, 5 and 10 years |
 | lead_times_public.csv | 21 | How long projects take, from half a year (building a battery) to sixteen (mines) |
 | benchmark_comparison_public.csv | 140 | Answer key: our figures against the benchmarks |
-| market_metrics_public.csv | 311 | Single figures with their source; scene 6 uses the investment rows MM354 to MM367 |
-| expert_outlooks_public.csv | 29 | What agencies and researchers say about pace and timing, each next to the clock it can be read against |
+| market_metrics_public.csv | 324 | Single figures with their source; scene 6 uses the investment rows MM354 to MM367 |
+| expert_outlooks_public.csv | 32 | What agencies and researchers say about pace and timing, each next to the clock it can be read against |
 
 The folders `nl`, `eu` and `global` hold the same data split by perspective.
 
@@ -65,14 +65,14 @@ Second chart: solar share of world electricity, 8.7% in 2025, with a straight-li
 ### 3. The slow clocks: wind, hydrogen, carbon capture
 The same growth chart for wind: 0.66 for the world against 1.3 needed.
 Split wind in two with `EU_ONSHORE_WIND_GW` and `EU_OFFSHORE_WIND_GW`: in the three years to the end of 2024 the EU added 12.6 GW of onshore wind a year and 1.8 GW offshore. The offshore fleet stood at 20.7 GW; the EU strategy asks for 60 GW by 2030 (reached in 2046 on a straight line) and the member states' goal for 86 to 89 GW (2060). That goal was 109 to 112 GW when first agreed in 2023.
-Hydrogen as a scale break: 0.308 GW in the EU against 6 GW promised for 2024 and 40 GW for 2030; 4 GW worldwide against 350 GW in 1.5 C scenarios. Announced hydrogen for 2030 fell from 49 to 37 Mt between two IEA reviews, with 4.2 Mt backed by committed projects.
+Hydrogen as a scale break: 0.31 GW in the EU at the end of 2024 against 6 GW promised, and 0.49 GW a year later against 40 GW for 2030; 4 GW worldwide against 350 GW in 1.5 C scenarios. Announced hydrogen for 2030 fell from 49 to 37 Mt between two IEA reviews, with 4.2 Mt backed by committed projects.
 Carbon capture: about 50 Mt a year operating against an EU target of 50 Mt of injection capacity by 2030 and a feasible upper bound of 0.37 Gt a year worldwide in the literature.
 
 ### 4. Waiting time
 A ladder of lead times from `lead_times_public.csv`: 1 to 5 years for a wind or solar project, 5 to 15 years for grid infrastructure, 14.1 years on average for European transmission investments, 16 years for a mine. Step chart of the months from interconnection request to operation in the United States: 22 (2008), 36 (2015), 55 (2024), 61 (2025). Dutch large batteries add a local ladder: one to five years of development, half a year to two years of building. Next to it the Dutch waiting list and the cost of grid congestion in the EU (EUR 4.0 billion in 2023, EUR 4.3 billion in 2024).
 
 ### 5. The Netherlands, 2010 to 2040
-One timeline with the renewable share (3.9% in 2010, 22.7% in 2025, 39% expected for 2030; PBL projects 34%, range 31 to 37%), offshore wind (21 GW planned for 2030, now 2040 in the official baseline), batteries (1.3 GW in 2025 to 28 GW in 2040; large batteries went from 84 systems and 0.35 GW at the end of 2024 to 286 systems and 0.75 GW a year later), dynamic contracts (5% of households in late 2024, 8% in mid-2026) and greenhouse gas reduction (37% in 2024, 55% target for 2030, reached between 2031 and 2038 in official projections). Add the clock's own history from `clock_history_public.csv`: read in 2017, the Dutch renewable-share clock pointed to 2107; in 2020 to 2031; today to 2032. Electrolysis repeats the offshore wind pattern: 3 GW moved from 2030 to 2035.
+One timeline with the renewable share (3.9% in 2010, 22.9% in 2025, 39% expected for 2030; PBL projects 34%, range 31 to 37%), offshore wind (21 GW planned for 2030, now 2040 in the official baseline), batteries (1.3 GW in 2025 to 28 GW in 2040; large batteries went from 84 systems and 0.35 GW at the end of 2024 to 286 systems and 0.75 GW a year later), dynamic contracts (5% of households in late 2024, 8% in mid-2026) and greenhouse gas reduction (37% in 2024, 55% target for 2030, reached between 2031 and 2038 in official projections). Add the clock's own history from `clock_history_public.csv`: read in 2017, the Dutch renewable-share clock pointed to 2107; in 2020 to 2031; today to 2032. Electrolysis repeats the offshore wind pattern: 3 GW moved from 2030 to 2035.
 
 ### 6. Does the money follow?
 One chart for the EU, from `market_metrics_public.csv` (rows MM356 to MM360, source I4CE): bars for the share of yearly investment needs covered in 2025, with a reference line at 100%. All climate investment 61% (EUR 534 billion of 878), wind power 25%, electricity grids 78%. Solar, battery storage and public charging are above 100% according to I4CE, but the dataset holds no percentage for them: show them as a text note beside the chart, not as bars with an invented length.

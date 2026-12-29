@@ -5,6 +5,7 @@ EU,EU,Grid flexibility,EU_CONGESTION_COST_EUR_BN,Cost of managing grid congestio
 EU,EU,Grid flexibility,EU_CONGESTION_COST_EUR_BN,Cost of remedial actions to manage grid congestion,2024-12-31,2024,4.3,EUR billion,actual,SRC089,ACER (EU Agency for the Cooperation of Energy Regulators),MM154,market_metrics.csv
 EU,EU,Low-carbon industry,EU_ELECTROLYSER_GW,Installed electrolyser capacity,2024-12-31,2024,0.308,GW,actual,SRC056,ACER (EU Agency for the Cooperation of Energy Regulators),MM060,market_metrics.csv
 EU,EU,Low-carbon industry,EU_ELECTROLYSER_GW,EU electrolyser capacity target 2024,2024-12-31,2024,6.0,GW,target,SRC056,ACER (EU Agency for the Cooperation of Energy Regulators),MM148,market_metrics.csv
+EU,EU,Low-carbon industry,EU_ELECTROLYSER_GW,Installed electrolyser capacity,2025-12-31,2025,0.49,GW,actual,SRC151,ACER (EU Agency for the Cooperation of Energy Regulators),MM371,market_metrics.csv
 EU,EU,Low-carbon industry,EU_ELECTROLYSER_GW,EU electrolyser capacity target 2030,2030-12-31,2030,40.0,GW,target,SRC057,Clean Hydrogen Partnership / European Hydrogen Observatory,MM059,market_metrics.csv
 EU,EU,Renewable generation,EU_OFFSHORE_WIND_ADDED_GW,Offshore wind capacity added,2024-12-31,2024,1.7,GW,actual,SRC119,International Energy Agency (IEA),MM238,market_metrics.csv
 EU,EU,Renewable generation,EU_OFFSHORE_WIND_ADDED_GW,Offshore wind capacity added,2025-12-31,2025,1.0,GW,actual,SRC119,International Energy Agency (IEA),MM239,market_metrics.csv
@@ -41,7 +42,7 @@ EU,EU,Renewable generation,EU_RENEWABLE_SHARE_PCT,Renewables share of gross fina
 EU,EU,Renewable generation,EU_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2022-12-31,2022,23.003,percent,actual,SRC088,Eurostat,,eurostat_renewable_share.csv
 EU,EU,Renewable generation,EU_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2023-12-31,2023,24.579,percent,actual,SRC088,Eurostat,,eurostat_renewable_share.csv
 EU,EU,Renewable generation,EU_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2024-12-31,2024,25.241,percent,actual,SRC088,Eurostat,,eurostat_renewable_share.csv
-EU,EU,Renewable generation,EU_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2025-12-31,2025,26.2,percent,provisional,SRC088,Eurostat,,eurostat_renewable_share.csv
+EU,EU,Renewable generation,EU_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2025-12-31,2025,26.596,percent,actual,SRC088,Eurostat,,eurostat_renewable_share.csv
 EU,EU,Renewable generation,EU_RENEWABLE_SHARE_PCT,EU renewable share target 2030,2030-12-31,2030,42.5,percent,target,SRC008,Eurostat,MM056,market_metrics.csv
 EU,Europe,Renewable generation,OWID_FOSSIL_SHARE_ELEC,Fossil share of electricity generation,2000-12-31,2000,54.515,percent,actual,SRC075,Our World in Data,,owid_electricity_subset.csv
 EU,Europe,Renewable generation,OWID_FOSSIL_SHARE_ELEC,Fossil share of electricity generation,2001-12-31,2001,53.988,percent,actual,SRC075,Our World in Data,,owid_electricity_subset.csv
@@ -493,6 +494,7 @@ Global,Africa,Renewable generation,AFRICA_RENEWABLE_CAPACITY_GW,Renewable capaci
 Global,Africa,Renewable generation,AFRICA_RENEWABLE_CAPACITY_GW,Renewable capacity target 2030 (Nairobi Declaration),2030-12-31,2030,300.0,GW,target,SRC079,"African Union (Africa Climate Summit), via E3G",MM124,market_metrics.csv
 Global,China,Renewable generation,CHINA_WIND_SOLAR_GW,Wind and solar capacity,2024-07-31,2024,1206.0,GW,actual,SRC086,"National Energy Administration of China (NEA), via Huanqiu",MM139,market_metrics.csv
 Global,China,Renewable generation,CHINA_WIND_SOLAR_GW,Wind and solar capacity,2025-12-31,2025,1840.0,GW,actual,SRC059,National Energy Administration of China (NEA),MM110,market_metrics.csv
+Global,China,Renewable generation,CHINA_WIND_SOLAR_GW,Wind and solar capacity,2026-11-30,2026,2066.97,GW,actual,SRC152,National Energy Administration of China (NEA),MM372,market_metrics.csv
 Global,China,Renewable generation,CHINA_WIND_SOLAR_GW,Wind and solar capacity pledge for 2030 (made in 2020),2030-12-31,2030,1200.0,GW,target,SRC086,"National Energy Administration of China (NEA), via Huanqiu",MM140,market_metrics.csv
 Global,China,Renewable generation,CHINA_WIND_SOLAR_GW,Wind and solar capacity target 2035,2035-12-31,2035,3600.0,GW,target,SRC081,"Xinhua (state news agency), citing NEA",MM113,market_metrics.csv
 Global,Global,Renewable generation,GLOBAL_RENEWABLE_CAPACITY_GW,Total renewable power capacity,2025-12-31,2025,5155.0,GW,actual,SRC020,IRENA,MM013,market_metrics.csv
@@ -503,6 +505,7 @@ Global,Global,Energy storage,GLOBAL_STORAGE_GW,National 2030 storage targets (su
 Global,Global,Energy storage,GLOBAL_STORAGE_GW,Energy storage pledge (COP29),2030-12-31,2030,1500.0,GW,target,SRC050,Ember,MM103,market_metrics.csv
 Global,India,Renewable generation,INDIA_NONFOSSIL_GW,Non-fossil installed capacity,2025-01-20,2025,217.62,GW,actual,SRC087,"Ministry of New and Renewable Energy (India), via PIB",MM142,market_metrics.csv
 Global,India,Renewable generation,INDIA_NONFOSSIL_GW,Non-fossil installed capacity,2025-12-31,2025,266.788,GW,actual,SRC062,"Ministry of Power / Ministry of New and Renewable Energy (India, PIB)",MM141,market_metrics.csv
+Global,India,Renewable generation,INDIA_NONFOSSIL_GW,Non-fossil installed capacity,2026-11-30,2026,318.48,GW,actual,SRC154,"Ministry of New and Renewable Energy (India, PIB)",MM374,market_metrics.csv
 Global,India,Renewable generation,INDIA_NONFOSSIL_GW,Non-fossil capacity target 2030,2030-12-31,2030,500.0,GW,target,SRC062,"Ministry of Power / Ministry of New and Renewable Energy (India, PIB)",MM074,market_metrics.csv
 Global,Africa,Renewable generation,OWID_FOSSIL_SHARE_ELEC,Fossil share of electricity generation,2000-12-31,2000,79.482,percent,actual,SRC075,Our World in Data,,owid_electricity_subset.csv
 Global,Africa,Renewable generation,OWID_FOSSIL_SHARE_ELEC,Fossil share of electricity generation,2001-12-31,2001,79.536,percent,actual,SRC075,Our World in Data,,owid_electricity_subset.csv
@@ -2646,7 +2649,8 @@ NL,Netherlands,Low-carbon industry,NL_ELECTROLYSIS_AMBITION_GW,Electrolysis inte
 NL,Netherlands,Low-carbon industry,NL_ELECTROLYSIS_AMBITION_GW,Electrolysis capacity expected for 2030 after the 2025 revision,2030-12-31,2030,1.2,GW,forecast,SRC102,Rijksdienst voor Ondernemend Nederland (RVO),MM196,market_metrics.csv
 NL,Netherlands,Low-carbon industry,NL_ELECTROLYSIS_AMBITION_GW,Electrolysis ambition for 2030 in the national hydrogen strategy (low end),2030-12-31,2030,3.0,GW,target,SRC101,European Hydrogen Observatory (Clean Hydrogen Partnership),MM192,market_metrics.csv
 NL,Netherlands,Low-carbon industry,NL_ELECTROLYSIS_AMBITION_GW,Electrolysis ambition for 2035 after the 2025 revision (low end),2035-12-31,2035,3.0,GW,target,SRC102,Rijksdienst voor Ondernemend Nederland (RVO),MM194,market_metrics.csv
-NL,Netherlands,System context,NL_GHG_REDUCTION_PCT,Greenhouse gas reduction versus 1990,2024-12-31,2024,37.0,percent,actual,SRC055,CBS / RIVM,MM065,market_metrics.csv
+NL,Netherlands,System context,NL_GHG_REDUCTION_PCT,Greenhouse gas reduction versus 1990,2024-12-31,2024,36.0,percent,actual,SRC158,CBS / RIVM (Emissieregistratie),MM065,market_metrics.csv
+NL,Netherlands,System context,NL_GHG_REDUCTION_PCT,Greenhouse gas reduction versus 1990,2025-12-31,2025,36.0,percent,provisional,SRC158,CBS / RIVM (Emissieregistratie),MM380,market_metrics.csv
 NL,Netherlands,System context,NL_GHG_REDUCTION_PCT,"Projected greenhouse gas reduction 2030 versus 1990 (low end, baseline)",2030-12-31,2030,46.0,percent,forecast,SRC076,PBL Netherlands Environmental Assessment Agency,MM118,market_metrics.csv
 NL,Netherlands,System context,NL_GHG_REDUCTION_PCT,"Projected greenhouse gas reduction 2030 versus 1990 (high end, baseline)",2030-12-31,2030,53.0,percent,forecast,SRC076,PBL Netherlands Environmental Assessment Agency,MM119,market_metrics.csv
 NL,Netherlands,System context,NL_GHG_REDUCTION_PCT,Statutory greenhouse gas reduction target 2030 versus 1990,2030-12-31,2030,55.0,percent,target,SRC084,Raad van State (Advisory Division),MM120,market_metrics.csv
@@ -2730,7 +2734,7 @@ NL,Netherlands,Renewable generation,NL_RENEWABLE_SHARE_PCT,Renewables share of g
 NL,Netherlands,Renewable generation,NL_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2022-12-31,2022,15.291,percent,actual,SRC088,Eurostat,,eurostat_renewable_share.csv
 NL,Netherlands,Renewable generation,NL_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2023-12-31,2023,17.588,percent,actual,SRC088,Eurostat,,eurostat_renewable_share.csv
 NL,Netherlands,Renewable generation,NL_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2024-12-31,2024,20.18,percent,actual,SRC088,Eurostat,,eurostat_renewable_share.csv
-NL,Netherlands,Renewable generation,NL_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2025-12-31,2025,22.7,percent,provisional,SRC088,Eurostat,,eurostat_renewable_share.csv
+NL,Netherlands,Renewable generation,NL_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2025-12-31,2025,22.865,percent,actual,SRC088,Eurostat,,eurostat_renewable_share.csv
 NL,Netherlands,Renewable generation,NL_RENEWABLE_SHARE_PCT,Expected renewable energy contribution 2030,2030-12-31,2030,39.0,percent,target,SRC084,Raad van State (Advisory Division),MM122,market_metrics.csv
 NL,Netherlands,Grid flexibility,NL_SMALL_CONNECTION_WEEKS,Average time to a new small-consumer grid connection,2022-12-31,2022,33.0,weeks,actual,SRC132,Netbeheer Nederland,MM314,market_metrics.csv
 NL,Netherlands,Grid flexibility,NL_SMALL_CONNECTION_WEEKS,Average time to a new small-consumer grid connection,2023-12-31,2023,39.0,weeks,actual,SRC132,Netbeheer Nederland,MM315,market_metrics.csv

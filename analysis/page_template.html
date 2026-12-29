@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta property="og:type" content="website"><meta property="og:title" content="{{title}}"><meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{url}}"><meta property="og:image" content="{{url}}preview.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{{url}}"><link rel="alternate" hreflang="{{other_lang}}" href="{{other_url}}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230C3B78'/%3E%3Cpath d='M13 6v20' stroke='%23FFD21F' stroke-width='3.5'/%3E%3Cpath d='M13 16h9' stroke='%23FF6B4F' stroke-width='3'/%3E%3Ccircle cx='23' cy='16' r='4' fill='%23FF6B4F'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0C3B78">
+<style>
+/* Overpass descends from the lettering on motorway signs. Yellow means one thing on this page: the target. */
+@font-face{font-family:Overpass;src:url(data:font/woff2;base64,{{font}}) format("woff2");font-weight:100 900;font-display:block}
+:root{--sign:#0C3B78;--sign2:#0A3269;--on:#fff;--on2:#C4D6EE;--rule:rgba(255,255,255,.2);--fast:#8CD3FF;--late:#FFB273;--slow:#FF6B4F;--unknown:#C4D6EE;--due:#FFD21F;
+--bg:#fff;--ink:#0E2038;--soft:#4C5F78;--line:#D3DDE9;--tint:#EAF1F9;--a:#0C5AA6;--b:#1B8F7A;--c:#C8451C;--mute:#7F93AB;--track:#DCE6F1}
+@media(prefers-color-scheme:dark){:root{--bg:#0A1626;--ink:#EAF1F9;--soft:#A9BAD0;--line:#293C55;--tint:#12233A;--a:#5AA2EE;--b:#209A72;--c:#E0653C;--mute:#8296AF;--track:#22344C}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 Overpass,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul{margin:0}
+h1{font-size:clamp(42px,8.1vw,104px);line-height:.95;letter-spacing:-.03em;font-weight:800;max-width:11.5ch;text-wrap:balance}
+h2{font-size:clamp(31px,4.3vw,52px);line-height:1.04;letter-spacing:-.022em;font-weight:800;text-wrap:balance}
+h3{font-size:18px;line-height:1.3;font-weight:700}
+p{max-width:62ch}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+button{font:inherit;color:inherit}.num,output,.year,td,.bar b{font-feature-settings:"tnum"}
+.small{font-size:15.5px;line-height:1.5}.soft{color:var(--soft)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:3px solid var(--a);outline-offset:3px;border-radius:3px}.sign :focus-visible{outline-color:#fff}
+
+/* The sign */
+.sign{position:relative;margin:14px;padding:44px clamp(20px,5vw,72px) 34px;border-radius:26px;background:var(--sign);color:var(--on)}
+.sign::before{content:"";position:absolute;inset:9px;border:3px solid #fff;border-radius:18px;pointer-events:none}
+.sign>*{max-width:1180px;margin-inline:auto}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;font-size:16.5px;margin-bottom:clamp(38px,6vw,76px)}.top strong{font-weight:700}.top span{display:flex;flex-wrap:wrap;gap:4px 28px}
+.intro{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:20px 64px;margin-top:34px;align-items:start}
+.lead{min-height:5.32em;font-size:clamp(21px,2.25vw,28px);line-height:1.33;font-weight:600;max-width:34ch;max-width:min(100%,32em)}
+.intro .why{color:var(--on2);font-size:17px}
+.controls{display:flex;flex-wrap:wrap;gap:18px clamp(24px,2.1vw,40px);margin-top:26px}
+fieldset{border:0;padding:0;margin:0;min-width:0}legend{font-size:16px;color:var(--on2);padding:0;margin-bottom:8px}
+.seg{display:inline-flex;border:2px solid #fff;border-radius:9px;overflow:hidden}
+.seg button{font-size:16.5px;font-weight:600;line-height:1.2;border:0;background:none;padding:11px clamp(11px,.95vw,15px) 8px;cursor:pointer}
+.seg button+button{border-left:2px solid #fff}.seg button:hover{background:rgba(255,255,255,.14)}.seg button[aria-pressed=true]{background:#fff;color:var(--sign)}
+.seg button:focus-visible{outline-offset:-5px}.seg button[aria-pressed=true]:focus-visible{outline-color:var(--sign)}
+.speed{position:relative;display:flex;align-items:center;gap:14px;min-height:43px}.speed #reset{position:absolute;top:100%;left:0;white-space:nowrap}.speed output{min-width:106px;white-space:nowrap;font-weight:600;font-size:16.5px;padding-top:3px}
+.speed input{appearance:none;-webkit-appearance:none;width:200px;height:28px;background:none;margin:0;cursor:pointer}
+.speed input::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:rgba(255,255,255,.5)}.speed input::-moz-range-track{height:4px;border-radius:2px;background:rgba(255,255,255,.5)}
+.speed input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-11px;border-radius:50%;background:#fff;border:0}.speed input::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#fff;border:0}
+.link{font-size:16px;background:none;border:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:0}
+.key{display:flex;flex-wrap:wrap;gap:5px 24px;font-size:16px;padding:0;list-style:none;color:var(--on2)}.key b{font-weight:700;color:var(--on)}
+.key i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:8px;vertical-align:-1px;background:var(--s)}.key i.tick{width:5px;height:19px;border-radius:1px;background:var(--due);vertical-align:-4px}.key i.ring{background:none;border:4px solid var(--on2)}
+.hint{font-size:16.5px;margin-top:12px}.guide{margin-top:44px}
+.board{margin-top:16px}
+.axis,.row{display:grid;grid-template-columns:minmax(220px,300px) 1fr 176px;gap:18px;align-items:center;padding-right:30px}
+.axis{position:sticky;top:0;z-index:3;height:46px;font-size:16px;color:var(--on2);background:var(--sign);border-bottom:2px solid #fff}
+.track{position:relative;height:100%}
+.axis>span{padding-top:4px}.axis .track span{position:absolute;transform:translateX(-50%);top:13px}.axis .track .due{top:8px;padding:6px 9px 2px;border-radius:5px;background:var(--due);color:#0E2038;font-weight:800;line-height:1.3}
+.row{position:relative;width:100%;min-height:54px;font-size:18px;font-weight:600;text-align:left;background:none;border:0;border-bottom:1px solid var(--rule);cursor:pointer;padding-block:0;padding-left:0}
+.row .name{padding-top:3px;line-height:1.2}
+.row:hover,.row[aria-expanded=true]{background:var(--sign2)}
+.row::after{content:"";position:absolute;right:8px;top:50%;width:9px;height:9px;margin-top:-8px;border:solid var(--on2);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .2s}.row[aria-expanded=true]::after{transform:rotate(225deg);margin-top:-3px}
+.row .track{height:54px}
+.grid{position:absolute;top:0;bottom:0;width:1px;background:var(--rule)}.grid.due{width:3px;margin-left:-1px;background:var(--due);opacity:.42}
+.gap{position:absolute;top:24px;height:6px;background:var(--s)}
+.aim{position:absolute;top:11px;width:5px;height:32px;border-radius:1px;background:var(--due);transform:translateX(-50%)}
+.dot{position:absolute;top:17px;width:20px;height:20px;border-radius:50%;margin-left:-10px;background:var(--s);box-shadow:0 0 0 3px var(--sign)}
+.dot.ring{background:var(--sign);border:5px solid var(--s)}
+.dot.off{border-radius:0;clip-path:polygon(0 0,100% 50%,0 100%);box-shadow:none}
+.row:hover .dot,.row[aria-expanded=true] .dot{box-shadow:0 0 0 3px var(--sign2)}.row:hover .dot.off,.row[aria-expanded=true] .dot.off{box-shadow:none}
+.year{font-size:23px;font-weight:800;line-height:1.05;padding-top:4px}.row[data-x=""] .year{font-size:18px}.year small{display:block;font-weight:500;color:var(--on2);font-size:15px;line-height:1.2}
+.detail{padding:28px clamp(16px,2.6vw,34px) 30px;margin:0 0 18px;border-radius:0 0 12px 12px;background:var(--bg);color:var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:34px}
+.detail p{margin-bottom:12px}.detail ul:not(.key){margin:4px 0 14px;padding-left:18px}.detail li{margin-bottom:6px}.detail .key{color:var(--soft);margin:2px 0 12px}.detail .key i{width:18px;height:5px;border-radius:2px;vertical-align:4px}.sign .detail :focus-visible{outline-color:var(--a)}
+svg{display:block;width:100%;height:auto;overflow:visible}svg text{fill:var(--soft);font-size:15px;font-family:inherit;font-feature-settings:"tnum"}svg .strong{fill:var(--ink);font-weight:700}svg .big{font-size:24px;font-weight:800}
+
+/* The stories */
+main>section{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,40px)}main>section+section{margin-top:clamp(84px,11vw,150px)}main>.sign+section{margin-top:clamp(76px,10vw,132px)}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px 72px;align-items:start}.split h2+p,.pair h2+p{margin-top:18px}.pair h2{font-size:clamp(30px,3.35vw,41px)}.split p+p{margin-top:14px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px 72px;align-items:start}
+.bars{position:relative;margin:30px 0 16px;padding-top:30px}
+.bars .full{position:absolute;right:0;top:0;bottom:2px;width:5px;border-radius:1px;background:var(--due);box-shadow:0 0 0 1px var(--ink)}.bars .full span{position:absolute;right:12px;top:0;font-size:15.5px;line-height:1.2;white-space:nowrap;color:var(--soft)}
+.bar+.bar{margin-top:15px}.bar{padding-right:5px}.bar p{display:flex;justify-content:space-between;gap:12px;max-width:none;font-size:17px;line-height:1.25;margin-bottom:5px;padding-right:12px}.bar b{font-weight:800}
+.bar div{height:20px;background:var(--track)}.bar div i{display:block;height:100%;min-width:3px;background:var(--s)}
+.wide h2{max-width:18ch}.wide h2+p{margin-top:18px}
+.spans{margin:36px 0 0}.spans,.scale{max-width:960px;padding-right:12px}.span{display:grid;grid-template-columns:210px 1fr;gap:18px;align-items:center;min-height:52px;font-size:17px;line-height:1.25}.span div{position:relative;height:100%;min-height:52px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 20%);border-right:1px solid var(--line)}
+.span i{position:absolute;top:12px;height:28px;background:var(--s);color:var(--bg);font-style:normal;font-weight:700;line-height:32px;padding-left:10px;white-space:nowrap}
+.scale{font-size:15px;color:var(--soft);display:grid;grid-template-columns:210px 1fr;gap:18px}.scale div{position:relative;height:28px}.scale div span{position:absolute;top:5px;transform:translateX(-50%);white-space:nowrap}
+.wait{margin-top:56px}.wait h3{font-size:22px}.wait h3+p{margin:2px 0 22px}
+#faster{list-style:none;padding:0;margin:30px 0 26px}#faster li{display:grid;grid-template-columns:312px 62px 1fr;gap:16px;align-items:start;padding:9px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.3}#faster li:last-child{border-bottom:1px solid var(--line)}#faster b{font-size:21px;font-weight:800;line-height:1.1;font-feature-settings:"tnum"}#fastertext+.small{margin-top:12px}.blocks{display:flex;flex-wrap:wrap;gap:3px}.blocks i{width:18px;height:20px;background:var(--c)}.blocks .now{background:var(--a)}
+.lot{display:grid;grid-template-columns:210px 1fr;gap:18px;align-items:start;margin-bottom:20px}.lot b{display:block;font-size:34px;line-height:1;font-weight:800;letter-spacing:-.02em;font-feature-settings:"tnum"}.lot span{font-size:16.5px;line-height:1.25;display:block;margin-top:2px}
+.lot div{display:flex;flex-wrap:wrap;gap:5px;padding-top:5px}.lot i{width:14px;height:14px;border-radius:50%;background:var(--s)}.lot i.out{background:none;border:3px solid var(--s)}
+table{border-collapse:collapse;font-size:16.5px;line-height:1.4;width:100%}td,th{text-align:left;vertical-align:top;padding:11px 18px 9px 0;border-bottom:1px solid var(--line)}th{font-weight:700;border-bottom:2px solid var(--ink)}td strong{font-weight:800}
+.scroll{overflow-x:auto;margin:26px 0 20px}#changes td:nth-child(2),#changes td:nth-child(3){white-space:nowrap}@media(min-width:1000px){#changes td:first-child{white-space:nowrap}}
+details{border-top:1px solid var(--line);padding:17px 0 13px}details:last-of-type{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:700;font-size:20px}details p,details ul{margin-top:12px}details ul{padding-left:20px;columns:2 320px;column-gap:48px}details li{margin-bottom:7px;break-inside:avoid}#read{margin-top:26px}
+footer{max-width:1180px;margin:72px auto 0;padding:0 clamp(20px,5vw,40px) 56px;font-size:16px;color:var(--soft)}
+
+@media(min-width:861px){.detail>div:first-child{position:sticky;top:64px;align-self:start}}
+@media(max-width:860px){.intro,.split,.pair,.detail{grid-template-columns:minmax(0,1fr)}.intro{margin-top:24px}.split,.detail{gap:26px}}
+@media(max-width:760px){body{font-size:17px}.sign{margin:6px;padding:34px 24px 26px;border-radius:20px}.sign::before{inset:6px;border-width:2.5px;border-radius:14px}
+.axis,.row{grid-template-columns:1fr 112px;gap:0 14px;padding-right:0}.axis>:first-child{display:none}.axis{font-size:14.5px;height:40px}.axis .track span{top:13px}.axis .track .odd{display:none}.axis .track .due{top:7px;padding:5px 6px 1px}
+.row{padding:11px 0 6px}.row .name{grid-column:1/-1;padding-right:28px}.row::after{top:23px;right:6px}.row .track{height:42px}.gap{top:18px}.aim{top:6px;height:30px}.dot{top:11px}.year{font-size:21px}.year small{font-size:14px}
+.seg button{padding:10px 11px 7px;font-size:15.5px}.lead{min-height:7.98em}#faster li{grid-template-columns:1fr auto;gap:5px 12px}.blocks{grid-column:1/-1}.detail{margin-inline:-10px}
+.span,.scale,.lot{grid-template-columns:minmax(0,1fr);gap:4px}.span{padding-top:8px}.span div{min-height:44px}.span i{top:6px;padding-left:7px;font-size:15px}.scale>span{display:none}.lot{margin-bottom:26px}.lot i{width:12px;height:12px}.lot b{font-size:30px}
+#changes tr{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);padding:12px 0}#changes td,#changes th{border:0;padding:1px 0}#changes td:first-child,#changes td:last-child{grid-column:1/-1}#changes td:first-child{font-weight:700}#changes th:first-child,#changes th:last-child{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.sign{-webkit-print-color-adjust:exact;print-color-adjust:exact}.controls,.hint{display:none}.axis{position:static}}
+</style>
+</head>
+<body>
+<noscript><p style="max-width:44em;margin:2em auto;padding:0 1em">{{noscript}} <a href="https://github.com/tjebbel/climate-tech-investment-intelligence">{{github}}</a></p></noscript>
+<main>
+<div class="sign">
+<nav class="top"><strong>Tjebbe Lodeizen</strong><span><a href="https://github.com/tjebbel/climate-tech-investment-intelligence">{{github}}</a><a id="other" data-url="{{other_url}}" href="{{other_url}}" hreflang="{{other_lang}}" lang="{{other_lang}}">{{other_name}}</a></span></nav>
+<h1>{{title}}</h1>
+<div class="intro"><p class="lead" id="answer" aria-live="polite"></p><p class="why">{{intro}}</p></div>
+<div class="controls">
+<fieldset><legend>{{q_shape}}</legend><div class="seg" id="shape"><button data-v="line" aria-pressed="true">{{shape_line}}</button><button data-v="compound" aria-pressed="false">{{shape_compound}}</button></div></fieldset>
+<fieldset><legend>{{q_place}}</legend><div class="seg" id="place"><button data-v="" aria-pressed="true">{{all}}</button><button data-v="NL" aria-pressed="false">{{nl}}</button><button data-v="EU" aria-pressed="false">{{eu}}</button><button data-v="Global" aria-pressed="false">{{world}}</button></div></fieldset>
+<fieldset><legend><label for="speed">{{q_speed}}</label></legend><div class="speed"><input type="range" id="speed" min="0.5" max="5" step="0.25" value="1"><output id="speedout" for="speed"></output><button class="link" id="reset" hidden>{{reset}}</button></div></fieldset>
+</div>
+<div class="guide"><ul class="key"><li><i class="tick"></i>{{k_target}}</li><li><i style="--s:var(--fast)"></i>{{k_fast}} (<b id="n_fast"></b>)</li><li><i style="--s:var(--late)"></i>{{k_late}} (<b id="n_late"></b>)</li><li><i style="--s:var(--slow)"></i>{{k_slow}} (<b id="n_slow"></b>)</li><li id="k_none">{{no_pace}} (<b id="n_none"></b>)</li><li id="k_ring"><i class="ring"></i>{{k_ring}}</li></ul>
+<p class="hint">{{select}}</p></div>
+<h2 class="vh">{{h_board}}</h2>
+<div class="board"><div class="axis"><span></span><div class="track" id="ticks"></div><span>{{reached}}</span></div><div id="rows"></div></div>
+</div>
+<section class="wide"><h2>{{h_faster}}</h2><p>{{p_faster}}</p><ul id="faster"></ul><p id="fastertext"></p><p class="small soft" id="fasternote"></p></section>
+<section class="split"><div><h2>{{h_past}}</h2><p id="pasttext"></p><p id="pastspread"></p><p class="small soft" id="pastnote"></p></div><div id="past"></div></section>
+<section class="split"><div><h2>{{h_counts}}</h2><p id="countstext"></p><p class="small soft" id="countsnote"></p></div><div><p class="small soft" style="margin:4px 0 10px">{{y_counts}}</p><div id="counts"></div></div></section>
+<section class="pair">
+<div><h2>{{h_money}}</h2><p id="moneytext"></p><div class="bars" id="money"></div><p class="small soft">{{n_money}}</p></div>
+<div><h2>{{h_built}}</h2><p>{{p_built}}</p><div class="bars" id="built"></div><p class="small soft">{{n_built}}</p></div>
+</section>
+<section class="wide"><h2>{{h_queue}}</h2><p>{{p_queue}}</p>
+<div class="spans" id="spans"></div><div class="scale"><span></span><div id="years"></div></div>
+<div class="wait"><h3>{{h_wait}}</h3><p class="soft">{{y_wait}}</p><div id="queue"></div><p id="queuemw"></p><p class="small soft" style="margin-top:12px">{{n_queue}}</p></div></section>
+<section class="wide"><h2>{{h_read}}</h2><div id="read">
+<details><summary>{{s_calc}}</summary><p>{{p_calc}}</p></details>
+<details><summary>{{s_limits}}</summary><p>{{p_limits}}</p></details>
+<details><summary>{{h_changes}}</summary><p>{{p_changes}}</p><div class="scroll"><table id="changes"></table></div><p>{{p_changes_also}}</p></details>
+<details><summary>{{s_table}}</summary><div class="scroll"><table id="table"></table></div><p class="small"><a href="https://github.com/tjebbel/climate-tech-investment-intelligence/blob/main/data/processed/transition_clocks_public.csv">{{csv}}</a></p></details>
+<details><summary>{{s_sources}}</summary><ul id="sources" class="small"></ul></details>
+</div></section>
+</main>
+<footer>{{foot}} <a href="https://github.com/tjebbel/climate-tech-investment-intelligence">{{github}}</a>. {{disclaimer}}</footer>
+<script>
+const D=/*DATA*/null;
+const L=/*TEXT*/null;
+const fill=(k,o)=>L[k].replace(/\{(\w+)\}/g,(m,x)=>o[x]);
+const A=2024,B=2050,$=s=>document.querySelector(s),X=y=>(Math.min(y,B)-A)/(B-A)*100;
+let shape='line',place='',open=null,speed=1;
+const day=d=>new Date(d+'T12:00:00Z').toLocaleDateString(L.locale,{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+const unit=u=>L.units[u]||u;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const num=v=>v==null?L.unknown:v.toLocaleString(L.locale,{maximumFractionDigits:Math.abs(v)<10?2:1});
+const pick=(...v)=>v.find(x=>x!=null)??null;
+// Arrival in calendar time at a multiple of the recent pace; 2031.0 is the end of 2030.
+function at(c,f){
+  const S=c.latest_value,T=c.target_value;
+  if(shape==='compound'&&c.recent_growth_pct!=null)return c.t0+Math.log(T/S)/Math.log(1+c.recent_growth_pct/100*f);
+  return c.recent_pace_per_year!=null&&S<T?c.t0+(T-S)/(c.recent_pace_per_year*f):null;
+}
+function read(c){
+  let y=shape==='line'?pick(c.arrival_year_straight_line,c.arrival_year_latest):pick(c.arrival_year_compound,c.arrival_year_straight_line,c.arrival_year_earliest);
+  let late=shape==='line'?pick(c.years_late_straight_line,c.years_late_latest):pick(c.years_late_compound,c.years_late_straight_line,c.years_late_earliest);
+  const t=speed===1?null:at(c,speed);
+  if(t!=null){y=Math.floor(t-1e-9);late=t-c.target_year-1}
+  const s=y==null?'none':late<=.5?'fast':late<=5?'late':'slow',moves=c.recent_pace_per_year!=null;
+  const d=y==null?0:y-c.target_year,far=2100-c.target_year;
+  const say=y==null?fill('target_in',{y:c.target_year}):y>2100?fill('d_far',{n:far}):s==='fast'?(d<0?fill(d===-1?'d_early1':'d_early',{n:-d}):L.w_fast):fill(d===1?'d_late1':'d_late',{n:d});
+  return{y,s,say,ring:y!=null&&!moves&&c.clock_id!=='C04',label:y==null?L.no_pace:y>2100?fill('after',{y:2100}):String(y)};
+}
+const still=matchMedia('(prefers-reduced-motion:reduce)');
+// Dots travel: from the target year on the first view, from their old place after a change.
+function travel(before,first){
+  if(still.matches||!Element.prototype.animate)return;
+  const how={duration:first?1100:450,easing:'cubic-bezier(.3,.7,.2,1)',fill:'backwards'};
+  document.querySelectorAll('.row').forEach((r,i)=>{
+    const dot=r.querySelector('.dot'),gap=r.querySelector('.gap'),t=+r.dataset.t,x=+r.dataset.x,o=before[r.dataset.id];
+    if(!first&&!o)return;
+    if(dot){
+      const from=first?t:o.x??t,wait=first?{...how,delay:250+i*22}:how;
+      dot.animate([{left:from+'%'},{left:x+'%'}],wait);
+      gap.animate([{left:Math.min(t,from)+'%',width:Math.abs(from-t)+'%'},{left:Math.min(t,x)+'%',width:Math.abs(x-t)+'%'}],wait);
+    }
+    const dy=first?0:o.top-r.getBoundingClientRect().top;
+    if(Math.abs(dy)>1)r.animate([{transform:`translateY(${dy}px)`},{transform:'none'}],how);
+  });
+}
+function places(){
+  const at={};
+  document.querySelectorAll('.row').forEach(r=>{const dot=r.querySelector('.dot'),k=r.querySelector('.track').getBoundingClientRect(),d=dot?.getBoundingClientRect();at[r.dataset.id]={top:r.getBoundingClientRect().top,x:d?(d.left+d.width/2-k.left)/k.width*100:null}});
+  return at;
+}
+function rows(first){
+  sync();
+  const before=places();
+  const list=D.clocks.filter(c=>!place||c.perspective===place).map(c=>({c,r:read(c)})).sort((a,b)=>(a.r.y??9e9)-(b.r.y??9e9)||a.c.target_year-b.c.target_year);
+  const ok=list.filter(o=>o.r.s==='fast').length,none=list.filter(o=>o.r.s==='none').length,n=list.length;
+  const o={n:ok||L.none_word,total:n,where:place?L['where_'+place]:'',x:num(speed),v:ok>1?L.v_more:L.v_one},on=list.filter(q=>q.r.s==='fast'),spots={};
+  for(const q of on){const k=q.c.short_label.split(':')[0];spots[k]=(spots[k]||0)+1}
+  const names=Object.entries(spots).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`${k}\u00a0(${v})`),far=!place&&ok&&!on.some(q=>q.c.perspective!=='Global');
+  $('#answer').textContent=fill(speed!==1?'a_speed':'a_'+shape,o)+(names.length>1?': '+new Intl.ListFormat(L.locale).format(names):'')+'.'+(far?L.a_far:'');
+  for(const s of['fast','late','slow','none'])$('#n_'+s).textContent=list.filter(q=>q.r.s===s).length;
+  $('#k_none').hidden=!none;
+  $('#k_ring').hidden=!list.some(q=>q.r.ring);
+  $('#rows').innerHTML=list.map(({c,r})=>{
+    const t=X(c.target_year),e=r.y==null?null:X(Math.max(r.y,A)),off=r.y>B;
+    return `<button class="row" data-id="${c.clock_id}" data-t="${t}" data-x="${e??''}" style="--s:var(--${r.s})" aria-expanded="${open===c.clock_id}"><span class="name">${esc(c.short_label)}</span><span class="track">${[2025,2030,2035,2040,2045].map(y=>`<i class="grid${y===2030?' due':''}" style="left:${X(y)}%"></i>`).join('')}${e==null?'':`<i class="gap" style="left:${Math.min(t,e)}%;width:${Math.abs(e-t)}%"></i>`}<i class="aim" style="left:${t}%"></i>${e==null?'':`<i class="dot${off?' off':r.ring?' ring':''}" style="left:${e}%"></i>`}</span><span class="year">${r.label}<small>${r.say}</small></span></button>${open===c.clock_id?detail(c,r):''}`}).join('');
+  travel(before,first===true);
+  $('#table').innerHTML=`<tr>${[L.t1,L.t2,L.t3,L.t4,L.reached].map(h=>`<th>${h}</th>`).join('')}</tr>`+list.map(({c,r})=>`<tr><td>${esc(c.short_label)}</td><td>${num(c.latest_value)}</td><td>${num(c.target_value)} ${esc(unit(c.unit))}</td><td>${c.target_year}</td><td>${r.label}</td></tr>`).join('');
+}
+function chart(series,o){
+  const W=innerWidth<760?360:o.w||560,H=o.h||280,L=o.l||44,R=o.r||96,T=18,Bt=30,ys=series.flatMap(s=>s.p.map(p=>p[1])).concat(o.line?[o.line.v]:[]),top=o.max||Math.max(...ys),m=top*1.06,raw=top/4,mag=10**Math.floor(Math.log10(raw)),step=[1,2,2.5,5,10].map(k=>k*mag).find(k=>k>=raw*.99);
+  const x0=o.x0,x1=o.x1,x=v=>L+(v-x0)/(x1-x0)*(W-L-R),y=v=>H-Bt-Math.min(v,m)/m*(H-T-Bt);
+  let g=[0,1,2,3,4,5].map(k=>k*step).filter(v=>v<=top*1.001).map(v=>`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-9}" y="${y(v)+5}" text-anchor="end">${num(v)}</text>`).join('');
+  for(let v=Math.ceil(x0/5)*5;v<=x1;v+=5)g+=`<text x="${x(v)}" y="${H-6}" text-anchor="middle">${v}</text>`;
+  if(o.line)g+=`<text class="strong" x="${W-R+9}" y="${y(o.line.v)+5}">${o.line.t}</text><line x1="${L}" x2="${W-R}" y1="${y(o.line.v)}" y2="${y(o.line.v)}" stroke="var(--ink)" stroke-width="7"/><line x1="${L}" x2="${W-R}" y1="${y(o.line.v)}" y2="${y(o.line.v)}" stroke="var(--due)" stroke-width="5"/>`;
+  g+=series.map(s=>`<path d="M${s.p.map(p=>x(p[0]).toFixed(1)+' '+y(p[1]).toFixed(1)).join('L')}" fill="none" stroke="${s.c}" stroke-width="${s.k||3.5}" stroke-linejoin="round" ${s.d?'stroke-dasharray="7 6"':''}/>`+(s.end||s.stop&&!s.d?`<circle cx="${x(s.p.at(-1)[0])}" cy="${y(s.p.at(-1)[1])}" r="7" fill="${s.c}"/>`:'')+s.p.map(p=>`<circle cx="${x(p[0])}" cy="${y(p[1])}" r="9" fill="transparent"><title>${s.n}, ${Math.ceil(p[0]-1e-3)}: ${num(p[1])} ${o.unit}</title></circle>`).join('')+(s.end?`<text class="strong big" x="${x(s.p.at(-1)[0])+15}" y="${y(s.p.at(-1)[1])+9}">${s.end}</text>`:'')).join('');
+  return`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.alt)}">${g}</svg>`;
+}
+function detail(c,r){
+  const P=D.paths[c.clock_id]||{},S=[];
+  if(P.needed)S.push({n:L.needed,p:P.needed,c:'var(--mute)',d:1});
+  if(P['straight line'])S.push({n:L.amount,p:P['straight line'],c:'var(--c)'});
+  if(P.compound)S.push({n:L.rate,p:P.compound,c:'var(--a)'});
+  if(speed!==1&&at(c,speed)!=null&&S.length){const y0=c.t0-1,g=1+(c.recent_growth_pct??0)/100*speed,v=y=>Math.min(c.target_value,shape==='compound'&&c.recent_growth_pct!=null?c.latest_value*g**(y-y0):c.latest_value+c.recent_pace_per_year*speed*(y-y0)),p=[[y0,v(y0)]];for(let y=Math.floor(y0+1e-3)+1;y<=2045;y++)p.push([y,v(y)]);S.push({n:L.yours,p,c:'var(--ink)'})}
+  const yrs=S.flatMap(s=>s.p.map(p=>p[0]));
+  for(const s of S){const k=s.p.findIndex(p=>p[1]>=c.target_value*.9999);if(k>=0){s.p=s.p.slice(0,k+1);s.stop=1}}   // a path ends where the target is reached
+  const g=S.length?`<ul class="key">${S.map(s=>`<li><i style="background:${s.c}"></i>${s.n}</li>`).join('')}</ul>`+chart(S,{x0:Math.min(...yrs),x1:Math.max(...yrs),r:62,h:300,max:c.target_value,unit:unit(c.unit),line:{v:c.target_value,t:L.goal},alt:fill('alt_path',{t:c.short_label})}):`<p class="soft">${L.no_path}</p>`;
+  const E=D.experts[c.clock_id]||[];
+  const F=c.required_pace_per_year&&c.recent_pace_per_year?c.required_pace_per_year/c.recent_pace_per_year:null;
+  const now=c.latest_value==null?'':'<p>'+[esc(fill('now',{v:num(c.latest_value),u:unit(c.unit),t:num(c.target_value),y:c.target_year,d:day(c.latest_date)})),c.required_pace_per_year!=null&&fill('need_year',{v:num(c.required_pace_per_year)}),c.recent_pace_per_year!=null&&fill('recent',{v:num(c.recent_pace_per_year)}),F>1.05&&`<strong>${fill('times',{x:F.toLocaleString(L.locale,{maximumFractionDigits:F<10?1:0})})}</strong>`,c.chance!=null&&fill('chance',{p:c.chance})].filter(Boolean).join(' ')+'</p>';
+  return`<div class="detail"><div><p class="small soft" style="margin:0 0 2px">${esc(fill('in_unit',{u:unit(c.unit)}))}</p>${g}</div><div><h3>${esc(c.indicator)}</h3>${now}${c.external_note?`<p class="small">${esc(c.external_note)}.</p>`:''}${E.length?`<h3>${L.experts}</h3><ul class="small">${E.map(e=>`<li>${esc(e.text)} <a href="${esc(e.link)}">${esc(e.body)}</a></li>`).join('')}</ul>`:''}<h3>${L.s_sources}</h3><ul class="small">${c.source_ids.split(';').map(s=>`<li><a href="${esc(D.sources[s].url)}">${esc(D.sources[s].name)}</a></li>`).join('')}</ul><button class="copy link">${L.copy}</button></div></div>`;
+}
+$('#ticks').innerHTML=[2025,2030,2035,2040,2045].map(y=>`<span class="${y===2030?'due':y%10?'odd':''}" style="left:${X(y)}%">${y}</span>`).join('');
+// The view lives in the address, so that a link opens the same view: ?growth=rate&place=NL&pace=2#C18
+function sync(){
+  const q=new URLSearchParams();if(shape!=='line')q.set('growth','rate');if(place)q.set('place',place);if(speed!==1)q.set('pace',speed);
+  const tail=(q.size?'?'+q:'')+(open?'#'+open:'');
+  try{history.replaceState(null,'',location.pathname+tail)}catch{}
+  $('#other').href=$('#other').dataset.url+tail;
+}
+$('#rows').addEventListener('click',e=>{const k=e.target.closest('.copy');if(k){(navigator.clipboard?.writeText(location.href)??Promise.reject()).then(()=>k.textContent=L.copied,()=>prompt(L.copy,location.href));return}const b=e.target.closest('.row');if(!b)return;open=open===b.dataset.id?null:b.dataset.id;const id=b.dataset.id;rows();document.querySelector(`.row[data-id="${id}"]`).focus({preventScroll:true})});
+for(const id of['shape','place'])$('#'+id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;choose(id,b.dataset.v);rows()});
+function choose(id,v){
+  if(id==='shape')shape=v;else{place=v;if(place&&D.clocks.find(c=>c.clock_id===open)?.perspective!==place)open=null}
+  for(const o of $('#'+id).children)o.setAttribute('aria-pressed',o.dataset.v===v);
+}
+const s=D.counts.solar,w=D.counts.wind,M=D.metrics,int=v=>v.toLocaleString(L.locale);
+const in15=q=>q.find(p=>p[0]===2015)[1];
+$('#countstext').textContent=fill('p_counts',{s0:in15(s),s1:s.at(-1)[1],w0:in15(w),w1:w.at(-1)[1],y:s.at(-1)[0]});
+$('#countsnote').innerHTML=fill('n_counts',{cite:'<a href="https://doi.org/10.1088/1748-9326/acf47a">Vinichenko et al., 2023</a>'});
+$('#counts').innerHTML=chart([{n:L.solar,p:s,c:'var(--a)',k:6,end:`${L.solar} ${s.at(-1)[1]}`},{n:L.wind,p:w,c:'var(--mute)',k:6,end:`${L.wind} ${w.at(-1)[1]}`}],{x0:2005,x1:2024,max:40,w:680,h:430,l:36,r:112,unit:L.countries,alt:fill('alt_counts',{s:s.at(-1)[1],w:w.at(-1)[1]})});
+const yr=y=>y==null?'':y>2100?fill('after',{y:2100}):y;
+const step=p=>p[1]==null?'':p[0]==null?`<strong>${yr(p[1])}</strong>`:p[0]===p[1]||p[0]>2100&&p[1]>2100?yr(p[1]):`${yr(p[0])} → <strong>${yr(p[1])}</strong>`;
+$('#changes').innerHTML=`<tr>${[L.t1,L.amount,L.rate,L.t_why].map(h=>`<th>${h}</th>`).join('')}</tr>`+D.revisions.map(r=>`<tr><td>${esc(D.clocks.find(c=>c.clock_id===r.id).short_label)}</td><td>${step(r.line)}</td><td>${step(r.compound)}</td><td>${esc(L.changes[r.id])}</td></tr>`).join('');
+// One block stands for the recent pace: blue is built now, orange has to come on top of it.
+const quick=D.clocks.filter(c=>c.times>1.05).sort((a,b)=>a.times-b.times),P=D.past;
+$('#faster').innerHTML=quick.map(c=>{const f=c.times,whole=Math.floor(f),rest=f-whole;return`<li><span>${esc(c.short_label)}</span><b>${f.toLocaleString(L.locale,{maximumFractionDigits:f<10?1:0})}\u00d7</b><span class="blocks" aria-hidden="true"><i class="now"></i>${'<i></i>'.repeat(whole-1)}${rest<.05?'':`<i style="width:${(rest*18).toFixed(1)}px"></i>`}</span></li>`}).join('');
+$('#fastertext').textContent=fill('p_faster2',P);
+$('#fasternote').textContent=fill('n_faster',P);
+$('#pasttext').textContent=fill('p_past',P);
+$('#pastspread').textContent=fill('p_past2',P);
+$('#pastnote').textContent=fill('n_past',P);
+// Two histograms on one axis: outcomes as percent of what the calculation gave.
+$('#past').innerHTML=(()=>{
+  const small=innerWidth<760,W=small?360:660,H=small?200:236,x=v=>v/260*(W-2)+1,top=Math.max(...P.bins_line,...P.bins_compound),B0=38,h=H-B0-30;
+  const strip=(bins,name,mid,c,k)=>{const y0=k*H+B0+h;return`<text class="strong" x="0" y="${k*H+20}">${name}</text>`+bins.map((n,i)=>`<rect x="${(x(i*10)+1).toFixed(1)}" y="${(y0-n/top*h).toFixed(1)}" width="${(W/26-2).toFixed(1)}" height="${(n/top*h).toFixed(1)}" fill="${c}"><title>${i<25?`${i*10}-${i*10+10}%`:'250%+'}: ${n}</title></rect>`).join('')+`<line x1="0" x2="${W}" y1="${y0}" y2="${y0}" stroke="var(--mute)"/><line x1="${x(100)}" x2="${x(100)}" y1="${k*H+30}" y2="${y0}" stroke="var(--ink)" stroke-width="2" stroke-dasharray="2 4"/><path d="M${x(mid)} ${y0+2}l7 11h-14z" fill="var(--ink)"/><text class="strong" x="${x(mid)+13}" y="${y0+17}">${fill('middle',{p:mid})}</text>`};
+  return`<svg viewBox="0 0 ${W} ${2*H+34}" role="img" aria-label="${esc(fill('alt_past',P))}">`+strip(P.bins_line,L.shape_line,P.line,'var(--c)',0)+strip(P.bins_compound,L.shape_compound,P.compound,'var(--a)',1)+[0,50,100,150,200].map(v=>`<text x="${x(v)}" y="${2*H+16}" text-anchor="${v?'middle':'start'}">${v}%</text>`).join('')+`<text x="${W}" y="${2*H+16}" text-anchor="end">250%+</text></svg><p class="small soft">${L.x_past}</p>`;
+})();
+$('#moneytext').textContent=fill('p_money',{a:int(M.invested),b:int(M.needed)});
+const bar=(n,p,hot)=>`<div class="bar"><p><span>${esc(n)}</span><b>${p.toLocaleString(L.locale,{maximumFractionDigits:p<10?1:0})}%</b></p><div><i style="width:${p}%;--s:var(--${hot?'c':'a'})"></i></div></div>`,full=t=>`<div class="full"><span>${t}</span></div>`;
+$('#money').innerHTML=full(L.t_need)+[[L.m_grid,M.needs_grid],[L.m_all,M.needs_all],[L.m_wind,M.needs_wind,1]].map(q=>bar(...q)).join('');
+$('#built').innerHTML=full(L.t_goal)+['C01','C18','C02','C22','C10','C20'].map(id=>D.clocks.find(c=>c.clock_id===id)).map(c=>({c,p:c.latest_value/c.target_value*100})).sort((a,b)=>b.p-a.p).map(({c,p})=>bar(c.short_label,p,p<10)).join('');
+$('#spans').innerHTML=[[L.lt_project,M.project_low,M.project_high,'a'],[L.lt_grid,M.grid_low,M.grid_high,'c']].map(([n,a,b,c])=>`<div class="span"><span>${n}</span><div><i style="left:${a/15*100}%;width:${(b-a)/15*100}%;--s:var(--${c})">${fill('lt_range',{a,b})}</i></div></div>`).join('');
+$('#years').innerHTML=[0,3,6,9,12,15].map(v=>`<span style="left:${v/15*100}%">${v}</span>`).join('');
+// One dot stands for a hundred requests.
+$('#queue').innerHTML=[[M.queue_new,L.q2,'c',''],[M.queue_done,L.q3,'b',''],[M.queue_other,L.q4,'mute','out'],[M.queue,L.q1,'a','']].map(([v,t,c,k])=>`<div class="lot" style="--s:var(--${c})"><p><b>${int(v)}</b><span>${t}</span></p><div aria-hidden="true">${`<i class="${k}"></i>`.repeat(Math.round(v/100))}</div></div>`).join('');
+$('#queuemw').textContent=fill('p_queue_mw',{a:int(M.queue_mw_before),b:int(M.queue_mw),p:Math.round((M.queue_mw/M.queue_mw_before-1)*100)});
+$('#sources').innerHTML=Object.entries(D.sources).map(([k,v])=>`<li><a href="${esc(v.url)}">${esc(v.name)}</a></li>`).join('');
+function pace(v,first){speed=v;$('#speed').value=v;$('#speedout').textContent=v===1?L.speed_now:fill('speed_x',{x:num(v)});$('#reset').hidden=v===1;rows(first)}
+$('#speed').addEventListener('input',e=>pace(Math.round(e.target.value*100)/100));
+$('#reset').addEventListener('click',()=>{pace(1);$('#speed').focus()});
+const asked=new URLSearchParams(location.search),wanted=location.hash.slice(1),first=+asked.get('pace');
+if(D.clocks.some(c=>c.clock_id===wanted))open=wanted;
+if(asked.get('growth')==='rate')choose('shape','compound');
+if(['NL','EU','Global'].includes(asked.get('place')))choose('place',asked.get('place'));
+pace(first>=.5&&first<=5?first:1,true);if(open)document.querySelector(`.row[data-id="${open}"]`).scrollIntoView({block:'center'});
+</script>
+</body>
+</html>

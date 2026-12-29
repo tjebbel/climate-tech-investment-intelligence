@@ -155,8 +155,19 @@ def check_public_outputs(src):
         for name in ("metrics.csv", "timeline.csv", "clocks.csv", "README.md"):
             check((OUT / folder / name).exists(), f"data/processed/{folder}/{name} is missing")
     for name in ("country_growth_public.csv", "growth_ceiling_counts_public.csv", "share_milestones_public.csv", "milestone_cohorts_public.csv",
-                 "clock_sensitivity_public.csv", "clock_history_public.csv", "lead_times_public.csv", "clock_paths_public.csv", "story_facts_public.csv"):
+                 "clock_sensitivity_public.csv", "clock_history_public.csv", "method_backtest_public.csv", "method_backtest_summary_public.csv", "lead_times_public.csv", "clock_paths_public.csv", "story_facts_public.csv"):
         check((OUT / name).exists(), f"data/processed/{name} is missing")
+    if (OUT / "method_backtest_public.csv").exists():      # recompute each case from the raw generation figures
+        cases = pd.read_csv(OUT / "method_backtest_public.csv")
+        raw = pd.read_csv(DATA / "owid_electricity_countries.csv").set_index(["country", "year"])
+        wrong = []
+        for r in cases.itertuples():
+            twh = raw[f"{r.technology}_electricity"]
+            a, b, z, n = twh[(r.country, r.start_year - 1)], twh[(r.country, r.start_year)], twh[(r.country, r.end_year)], r.end_year - r.start_year
+            if abs(100 * z / (b + n * (b - a)) - r.actual_pct_of_straight_line) > 0.01 or abs(100 * z / (b * (b / a) ** n) - r.actual_pct_of_compound) > 0.01:
+                wrong.append((r.technology, r.country, r.start_year))
+        check(not wrong, f"method_backtest_public.csv: cases that differ from the raw figures {wrong[:5]}")
+        print(f"method_backtest_public.csv: {len(cases)} cases; {'agree' if not wrong else 'DO NOT AGREE'} with the raw figures")
     timeline = read(OUT / "timeline_public.csv")
     units = timeline.groupby("series_id").unit.nunique()
     check((units == 1).all(), f"timeline_public.csv: series with more than one unit {units[units > 1].index.tolist()}")

@@ -50,7 +50,28 @@ A clock compares the latest value of an indicator with a dated target. Time is c
 - `achieved` records a target that was already reached, `external` takes the arrival year from another source, `interp` reads the year off two official projection points, and `required_only` reports the required pace when no recent pace is known.
 - Status: `ahead or on time` when every estimate is at most half a year late, `depends on growth shape` when only the earliest estimate is, `late` when the earliest estimate is at most five years late and `very late` beyond that.
 
-These are extrapolations of one recent period, not forecasts. They ignore saturation, grid access, policy changes and weather, and the compound estimate assumes that a growth rate holds for years. Where the two estimates differ, the later one is the prudent reading.
+These are extrapolations of one recent period, not forecasts. They ignore saturation, grid access, policy changes and weather, and the compound estimate assumes that a growth rate holds for years. Where the two estimates differ, the later one is the prudent reading; the test below supports that.
+
+## Did this calculation work in the past?
+`method_backtest_public.csv` repeats the clock calculation on past data. A case is one country, one technology (solar or wind) and one starting year from 2010. It takes the generation added in that year, continues it for five years as a straight line and as compound growth, and compares both with the generation measured five years later. Countries count when they generated at least 30 TWh and the technology supplied at least 1% of it at the start. That gives 472 cases in 48 countries. In 78 other cases generation had fallen or stood still in the starting year, so there was no pace to continue.
+
+- **Straight line:** the median outcome was 103% of the calculation (95% interval 96-111%, drawing whole countries at random). That supports its place as the default on the page.
+- **Compound growth:** the median outcome was 70% (66-74%), so this calculation was usually too optimistic.
+- **Spread:** one case in ten ended below 58% of the straight line and one in ten above 189%. In 47% of the cases the outcome was below the straight line and in 28% it was above compound growth. The two estimates are therefore two readings and not a range that contains the outcome.
+- **Solar and wind:** solar ended at a median 116% of the straight line, wind at 96%.
+- **Faster than before:** in 27% of the cases a country added on average at least twice its earlier yearly amount over the next five years, and in 8% at least five times.
+
+`method_backtest_summary_public.csv` repeats the test over three and eight years, with other minimum shares and with a pace measured over three years. The median stays between 97% and 111% of the straight line and between 48% and 83% of compound growth.
+
+The test has limits. It covers solar and wind generation only, so it says nothing about hydrogen, carbon capture, storage or shares of energy use. Generation varies with the weather, and a weak starting year makes the next pace look high. Cases of one country overlap in time. Countries where solar and wind never reached 1% are not in it.
+
+## Clocks with a reading within the year
+The clocks for wind and solar in China and for non-fossil power in India use the latest month (November 2026) and the same month a year earlier. A window of twelve months keeps out the season: China connects much of its new capacity in December. The other clocks use year-end values or the window named in the file.
+
+The clock for Dutch batteries counts systems above 1 MWh (Statistics Netherlands) at both ends of the pace, while the guide value of 110 GWh covers all batteries. Smaller batteries added about 0.5 GWh at the end of 2025, so the clock reads slightly late. Growth of 154% a year on 1.6 GWh cannot last; read its compound year as a lower bound.
+
+## Interactive page
+`docs/index.html` and `docs/nl/index.html` read the public clock table. At the recent pace they show the arrival years of that table. The slider multiplies the recent yearly amount, or the recent growth rate, and applies the same two formulas again. Clocks without a recent pace keep the year of the official projection. `data/raw/clock_revisions.csv` keeps the reading of a clock before an update; the page compares it with the present one. The section on speed divides the pace that is needed by the recent pace, for every clock that knows both and is behind. For capacity targets in renewable generation the page adds how often countries sped up as much with solar or wind, counted from `method_backtest_public.csv`; those are single countries and generation, so the figure is an indication. The view is kept in the address (`?growth=rate&place=NL&pace=2#C18`), so a link opens the same view. Dutch labels and statements are translations kept in `analysis/page_text.json`; the build stops when one is missing.
 
 ## Growth metric and academic benchmarks
 `electricity_growth_public.csv` measures solar and wind growth as the generation added in a year divided by total generation in that year, in percent, and as a three-year mean to dampen weather. This follows the national-growth studies in the literature, which normalise growth to total electricity supply. Their numbers come from fitted growth curves and give the maximum rate a country reached, so the comparison is indicative. Wind in the dataset includes offshore wind; some benchmarks cover onshore wind only. Total generation is used where the studies use electricity supply.

@@ -13,7 +13,7 @@ Data sources to add (Data > New Data Source > Text file), all from `data/process
 |---|---|---|
 | `Growth` | electricity_growth_public.csv | 462 |
 | `Ceilings` | growth_ceiling_counts_public.csv | 189 |
-| `Timeline` | timeline_public.csv | 2,891 |
+| `Timeline` | timeline_public.csv | 2,895 |
 | `Lead times` | lead_times_public.csv | 21 |
 | `Clock history` | clock_history_public.csv | 26 |
 | `Benchmarks` | academic_benchmarks_public.csv | 62 |
@@ -110,7 +110,7 @@ Source `Clocks` (from the first guide). Filter `clock_id`: C10, C11, C16, C20, C
 2. The two differ by a factor of twenty to more than a hundred, so do not use a broken axis. Use one row per clock with an independent axis (right-click the axis > Edit Axis > Independent axis ranges for each row), and print both numbers as labels.
 3. Calculated field `Share of target reached`: `SUM([latest_value]) / SUM([target_value])`, formatted as percentage, on Label.
 
-Check: EU electrolysers 0.308 GW against 40 GW (0.8%) and against 6 GW for 2024 (5%); world CO2 capture 50 Mt against 1,024 Mt (5%); EU CO2 storage 0.025 Mt against 50 Mt.
+Check: EU electrolysers 0.49 GW at the end of 2025 against 40 GW (1.2%); at the end of 2024 it was 0.308 GW against 6 GW (5%); world CO2 capture 50 Mt against 1,024 Mt (5%); EU CO2 storage 0.425 Mt against 50 Mt.
 
 ## Scene 4. Waiting time
 
@@ -152,12 +152,12 @@ One dashboard with small charts on a shared time axis from 2010 to 2040. All fro
 
 | Sheet | `series_id` | Check |
 |---|---|---|
-| Renewable share | NL_RENEWABLE_SHARE_PCT | 3.9% (2010), 22.7% (2025, provisional), target 39% (2030) |
+| Renewable share | NL_RENEWABLE_SHARE_PCT | 3.9% (2010), 22.9% (2025), target 39% (2030) |
 | Offshore wind | NL_OFFSHORE_WIND_GW | 4.7 GW (2024); 21 GW was the target for 2030 and is the forecast for 2040 |
 | Batteries | NL_BATTERY_POWER_GW | 1.3 GW (2025), 8.7 (2030), 15.8 (2035), 28 (2040) |
 | Large batteries | NL_LARGE_BATTERY_SYSTEMS and NL_LARGE_BATTERY_POWER_GW | 84 systems and 0.35 GW (2024); 286 systems and 0.75 GW (2025) |
 | Dynamic contracts | NL_DYNAMIC_CONTRACT_SHARE_PCT | 5% (2024), 7% (2025), 8% (2026) |
-| Emissions | NL_GHG_REDUCTION_PCT | 37% (2024); 46 to 53% projected for 2030 against a target of 55% |
+| Emissions | NL_GHG_REDUCTION_PCT | 36% (2024 and 2025); 46 to 53% projected for 2030 against a target of 55% |
 | Electrolysis | NL_ELECTROLYSIS_AMBITION_GW | 3 GW as target for 2030 and again for 2035; 1.2 GW expected for 2030 |
 
 ### Sheet 5b `What the clock said`: the clock's own history
@@ -168,7 +168,7 @@ Source `Clock history`, filter `geography` Netherlands.
 3. Tooltip: "Read in <estimate_year>, with a share of <share_pct>% and a pace of <pace_3yr_points_per_year> points a year, the target was reached in <first_year_at_target>."
 4. Duplicate for the EU.
 
-Check, Netherlands: 2107 (read in 2017), 2031 (read in 2020), 2041 (read in 2023), 2032 (read in 2025). EU: 2090 (read in 2017), 2037 (2020), 2041 (2025).
+Check, Netherlands: 2107 (read in 2017), 2031 (read in 2020), 2041 (read in 2023), 2032 (read in 2025). EU: 2090 (read in 2017), 2037 (2020), 2039 (2025).
 
 This sheet carries the main caveat of the whole entry: a clock is a reading of the recent pace, and it moves when the pace moves. Put it last and say so.
 

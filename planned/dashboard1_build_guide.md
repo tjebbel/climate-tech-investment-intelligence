@@ -8,9 +8,9 @@ This guide builds the first scene of the storyboard (`tableau/iron_viz_storyboar
 3. The file has 15 rows. `Clock Id` is the key.
 
 ## 2. Calculated fields
-Create the fields from the storyboard table in this order: Years remaining, Required pace, Pace ratio, Arrival (straight line), Arrival (compound), the parameter `Growth shape`, Arrival (chosen), Years late and Status. Clocks without a recent pace (C13, C14, C15) return no arrival from these formulas: for those, use the columns `Arrival Year External` and `Arrival Year Projection Low` from the file.
+Create the fields from the storyboard table in this order: Years remaining, Required pace, Pace ratio, Arrival (straight line), Arrival (compound), the parameter `Growth shape`, Arrival (chosen), Years late and Status. Clocks without a recent pace (C14, C15, C20) return no arrival from these formulas: for those, use the columns `Arrival Year External` and `Arrival Year Projection Low` from the file.
 
-Check your results against the file: C01 should arrive in 2034 on a straight line and in 2031 with compound growth; C02 in 2035 and 2029; C09 in 2041; C12 in 2032.
+Check your results against the file: C01 should arrive in 2034 on a straight line and in 2031 with compound growth; C02 in 2035 and 2029; C09 in 2039; C12 in 2032.
 
 ## 3. The chart
 1. Put `Indicator` on Rows, sorted by Years late.

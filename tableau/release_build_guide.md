@@ -27,19 +27,19 @@ Check, number of clocks per status:
 | Status | Straight line | Compound |
 |---|---|---|
 | On time or early | 1 | 3 |
-| Late | 2 | 1 |
-| Very late | 4 | 3 |
+| Late | 2 | 2 |
+| Very late | 4 | 2 |
 
 Check, arrival year:
 
 | Clock | Straight line | Compound |
 |---|---|---|
-| India: non-fossil 500 GW | 2030 | 2028 |
+| India: non-fossil 500 GW | 2030 | 2029 |
 | World: renewables 11,000 GW | 2034 | 2031 |
 | World: storage 1,500 GW | 2035 | 2029 |
-| EU: 42.5% renewable energy | 2041 | 2041 |
+| EU: 42.5% renewable energy | 2039 | 2039 |
 | EU: offshore wind 60 GW | 2046 | 2035 |
-| EU: electrolysers 40 GW | after 2100 | 2036 |
+| EU: electrolysers 40 GW | after 2100 | 2035 |
 | World: CO2 capture 1,024 Mt | after 2100 | 2089 |
 
 The EU renewable share has no compound estimate, so it does not move with the switch.
@@ -53,7 +53,7 @@ Check: solar at 0.8 or more is 3 (2015), 11 (2020) and 31 (2024) of 71 countries
 
 ## Dashboard C. The Netherlands waits
 1. Sheet 5b of `scenes_2_to_5_build_guide.md`: the history of the Dutch clock. Check: 2107 (read in 2017), 2031 (2020), 2041 (2023), 2032 (2025).
-2. Add an annotation at the last point: "The clock says 2032. PBL projects 34% in 2030 (31 to 37%) and gives the 39% a chance below 5%." The clock and the projection agree: at the recent pace the share is about 35% at the end of 2030.
+2. Add an annotation at the last point: "The clock says 2032. PBL projects 34% in 2030 (31 to 37%) and gives the 39% a chance below 5%." The clock and the projection agree: at the recent pace the share is 35 to 36% at the end of 2030.
 3. Sheet 4a of the same guide: lead times. Keep only wind and solar projects (1 to 5 years), new grid infrastructure (5 to 15 years) and the delivery of a high-voltage transformer in the Netherlands (3 to 5 years).
 4. Three large numbers as text: 15,498 requests on the Dutch waiting list for offtake on 30 June 2026; 2,656 new in the first half of 2026; 1,699 honoured. Add in small type: "Another 613 left the list for other reasons."
 5. Title: "In the Netherlands the queue for the grid grows".

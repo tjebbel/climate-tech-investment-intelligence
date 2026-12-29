@@ -20,6 +20,8 @@ publicly_publishable = yes, and writes to data/processed:
     milestone_cohorts_public.csv     how fast early and late adopters went from 1 to 5 percent
     clock_sensitivity_public.csv     the renewable-share clocks under different pace windows
     clock_history_public.csv         what those clocks would have said in each earlier year
+    method_backtest_public.csv       the clock calculation repeated on past solar and wind data, one row per case
+    method_backtest_summary_public.csv how far off it was, also with other settings
     lead_times_public.csv            how long projects take, from official sources and the literature
     clock_paths_public.csv           each clock year by year: the pace needed and the recent pace continued
     story_facts_public.csv           headline numbers for the dashboards, each traced to its file
@@ -61,6 +63,9 @@ LAST_DATE_YEAR = 2100     # arrival dates beyond this year are left blank
 CEILINGS = {"solar": ["B02", "B07", "B04", "B08", "B05"], "wind": ["B01", "B06", "B03", "B09"]}
 MILESTONES = (1, 5, 10, 20)           # shares of electricity generation, percent
 SENSITIVITY_WINDOWS = (1, 3, 5, 10)   # years used to measure the recent pace of a share
+BACKTEST = dict(horizon=5, min_share=1.0, pace_years=1)   # years ahead, smallest share of generation at the start, years used for the pace
+BACKTEST_FIRST_YEAR = 2010
+BACKTEST_MIN_TWH = 30                 # smallest electricity system in the test
 PATH_END_YEAR = 2045                  # last year of the year-by-year clock paths
 AGGREGATES = ["World", "Africa", "Asia", "Europe", "North America", "South America", "Oceania", "Middle East (Ember)", "European Union (27)"]
 
@@ -290,7 +295,7 @@ def build_clocks(clk, met, pub):
             arrival_year_projection_high=rnd(proj_high, 1), arrival_year_projection_low=rnd(proj_low, 1),
             arrival_year_earliest=min(arrive.values()) if arrive else None, arrival_year_latest=max(arrive.values()) if arrive else None,
             years_late_earliest=rnd(min(vals), 1) if vals else None, years_late_latest=rnd(max(vals), 1) if vals else None,
-            shortfall_at_target_date_pct=rnd(100 * (1 - S / T), 1) if years_left is not None and years_left <= 1e-9 and S < T else None,
+            shortfall_at_target_date_pct=rnd(100 * (1 - S / T), 1) if years_left is not None and abs(years_left) <= 1e-9 and S < T else None,
             status=status, external_note=c["external_note"], story_note=c["story_note"],
             source_ids=";".join(sorted(used)), publishable="yes" if used <= pub else "no"))
     out = pd.DataFrame(rows)
@@ -390,6 +395,69 @@ def build_ceiling_counts(cg, ben):
                                  threshold=level, countries_with_data=len(d), countries_at_or_above=int((d[col] >= level).sum())))
     out = pd.DataFrame(rows)
     out["share_pct"] = (100 * out.countries_at_or_above / out.countries_with_data).round(1)
+    return out
+
+
+def build_backtest(countries, horizon, min_share, pace_years):
+    """Repeat the clock calculation on past data: what it said `horizon` years ahead, and what happened.
+
+    A case is one country, technology and starting year. Returns the cases and the number of starts where generation
+    had fallen, for which the calculation gives no arrival at all."""
+    rows, falling = [], {"solar": 0, "wind": 0}
+    for country, g in countries.groupby("country"):
+        g = g.set_index("year").sort_index()
+        for tech in ("solar", "wind"):
+            twh, share = g[f"{tech}_electricity"], g[f"{tech}_share_elec"]
+            for year in g.index:
+                if year < BACKTEST_FIRST_YEAR or not {year - pace_years, year + horizon} <= set(g.index):
+                    continue
+                before, start, end = twh[year - pace_years], twh[year], twh[year + horizon]
+                if pd.isna([before, start, end, share[year]]).any() or before <= 0 or share[year] < min_share or g.electricity_generation[year] < BACKTEST_MIN_TWH:
+                    continue
+                pace = (start - before) / pace_years
+                if pace <= 0:
+                    falling[tech] += 1
+                    continue
+                line, compound = start + horizon * pace, start * (start / before) ** (horizon / pace_years)
+                rows.append(dict(technology=tech, country=country, iso_code=g.iso_code[year], start_year=int(year), end_year=int(year + horizon),
+                                 start_twh=start, recent_pace_twh_per_year=pace, straight_line_twh=line, compound_twh=compound, actual_twh=end,
+                                 actual_pct_of_straight_line=100 * end / line, actual_pct_of_compound=100 * end / compound,
+                                 pace_multiple=(end - start) / horizon / pace, source_id=OWID_SOURCE))
+    out = pd.DataFrame(rows)
+    num = out.select_dtypes("number").columns.drop(["start_year", "end_year"])
+    out[num] = out[num].round(4)
+    return out.sort_values(["technology", "country", "start_year"]).reset_index(drop=True), falling
+
+
+def median_interval(cases, column, draws=2000):
+    """95% interval of a median. Whole countries are drawn, because the cases of one country overlap in time."""
+    groups, rng = [g.to_numpy() for _, g in cases.groupby("country")[column]], np.random.default_rng(1)
+    medians = [np.median(np.concatenate([groups[i] for i in rng.integers(0, len(groups), len(groups))])) for _ in range(draws)]
+    return np.quantile(medians, [.025, .975])
+
+
+def build_backtest_summary(countries):
+    """The main test and the same test with one setting changed at a time."""
+    rows = []
+    for change in ({}, dict(horizon=3), dict(horizon=8), dict(min_share=0.5), dict(min_share=2.0), dict(pace_years=3)):
+        setting = {**BACKTEST, **change}
+        cases, falling = build_backtest(countries, **setting)
+        for tech in ("solar and wind", "solar", "wind"):
+            d = cases if tech == "solar and wind" else cases[cases.technology == tech]
+            line, compound = d.actual_pct_of_straight_line, d.actual_pct_of_compound
+            (a, b), (e, f) = [median_interval(d, c) if not change else (np.nan, np.nan) for c in (line.name, compound.name)]
+            rows.append(dict(test="main" if not change else "check", technology=tech, years_ahead=setting["horizon"], min_share_pct=setting["min_share"],
+                             pace_years=setting["pace_years"], cases=len(d), countries=d.country.nunique(),
+                             starts_with_falling_generation=sum(falling.values()) if tech == "solar and wind" else falling[tech],
+                             below_straight_line_pct=100 * (line < 100).mean(), above_compound_pct=100 * (compound > 100).mean(),
+                             median_pct_of_straight_line=line.median(), p10_pct_of_straight_line=line.quantile(.1), p90_pct_of_straight_line=line.quantile(.9),
+                             median_low_pct_of_straight_line=a, median_high_pct_of_straight_line=b,
+                             median_pct_of_compound=compound.median(), p10_pct_of_compound=compound.quantile(.1), p90_pct_of_compound=compound.quantile(.9),
+                             median_low_pct_of_compound=e, median_high_pct_of_compound=f,
+                             pace_doubled_pct=100 * (d.pace_multiple >= 2).mean(), pace_times_five_pct=100 * (d.pace_multiple >= 5).mean()))
+    out = pd.DataFrame(rows)
+    num = [c for c in out.columns if c.endswith("_pct") or "_pct_of_" in c]
+    out[num] = out[num].round(2)
     return out
 
 
@@ -587,7 +655,7 @@ def build_clock_paths(clocks):
     return pd.DataFrame(rows)
 
 
-def build_story_facts(growth, ceilings, clocks, hist, miles, cohorts, leads, tl):
+def build_story_facts(growth, ceilings, clocks, hist, miles, cohorts, leads, tl, tests):
     """Headline numbers for the dashboards. Every sentence is filled from the data, so it cannot drift from the files."""
     facts = []
 
@@ -655,6 +723,15 @@ def build_story_facts(growth, ceilings, clocks, hist, miles, cohorts, leads, tl)
         if (geo, 2017) in h.index:
             add(f"CLOCK_HISTORY_{key}", "Clock history", f"{geo}: read in 2017 the renewable-share clock pointed to {yr(h[(geo, 2017)])}; read in {last} it points to {yr(h[(geo, last)])}.",
                 int(h[(geo, last)]), "year", "clock_history_public.csv", f"{geo}, estimate_year 2017 and {last}, first_year_at_target")
+    k = tests[(tests.test == "main") & (tests.technology == "solar and wind")].iloc[0]
+    where = "test main, solar and wind"
+    add("BACKTEST_STRAIGHT_LINE", "Backtest", f"In {k.cases} past cases of solar and wind in {k.countries} countries, the median outcome after five years was "
+        f"{k.median_pct_of_straight_line:.0f}% of what the straight line gave.", round(float(k.median_pct_of_straight_line)), "percent",
+        "method_backtest_summary_public.csv", where + ", median_pct_of_straight_line")
+    add("BACKTEST_COMPOUND", "Backtest", f"In the same cases it was {k.median_pct_of_compound:.0f}% of what compound growth gave.",
+        round(float(k.median_pct_of_compound)), "percent", "method_backtest_summary_public.csv", where + ", median_pct_of_compound")
+    add("BACKTEST_PACE_DOUBLED", "Backtest", f"In {k.pace_doubled_pct:.0f}% of those cases a country built at least twice its earlier yearly amount, on average over the next five years.",
+        round(float(k.pace_doubled_pct)), "percent", "method_backtest_summary_public.csv", where + ", pace_doubled_pct")
     m = miles.set_index(["entity", "technology"])
     for tech in ("solar", "wind"):
         if ("World", tech) in m.index and not pd.isna(m.years_1_to_5pct[("World", tech)]):
@@ -833,11 +910,13 @@ def main():
     miles = build_milestones(d["countries"], d["owid"])
     cohorts = build_milestone_cohorts(miles, int(d["countries"].year.max()))
     sens, hist = build_clock_sensitivity(d["eur"], mp)
+    cases, _ = build_backtest(d["countries"], **BACKTEST)
+    tests = build_backtest_summary(d["countries"])
     leads = build_lead_times(mp, benp)
     extras = build_extras(ceilings, miles, sens, hist, leads)
     paths = build_clock_paths(clocks)
     experts = build_expert_outlooks(d["exp"], d["src"], d["lit"], clocks, pub)
-    facts = build_story_facts(growth, ceilings, clocks, hist, miles, cohorts, leads, tl)
+    facts = build_story_facts(growth, ceilings, clocks, hist, miles, cohorts, leads, tl, tests)
     dates = d["src"].access_date[d["src"].access_date.str.match(r"^\d{4}-\d{2}-\d{2}$")]
     as_of = dates.max() if len(dates) else "unknown"
 
@@ -857,6 +936,8 @@ def main():
     cohorts.to_csv(out / "milestone_cohorts_public.csv", index=False)
     sens.to_csv(out / "clock_sensitivity_public.csv", index=False)
     hist.to_csv(out / "clock_history_public.csv", index=False)
+    cases.to_csv(out / "method_backtest_public.csv", index=False)
+    tests.to_csv(out / "method_backtest_summary_public.csv", index=False)
     leads.to_csv(out / "lead_times_public.csv", index=False)
     paths.to_csv(out / "clock_paths_public.csv", index=False)
     facts.to_csv(out / "story_facts_public.csv", index=False)

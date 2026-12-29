@@ -5,6 +5,7 @@ EU,EU,Grid flexibility,EU_CONGESTION_COST_EUR_BN,Cost of managing grid congestio
 EU,EU,Grid flexibility,EU_CONGESTION_COST_EUR_BN,Cost of remedial actions to manage grid congestion,2024-12-31,2024,4.3,EUR billion,actual,SRC089,ACER (EU Agency for the Cooperation of Energy Regulators),MM154,market_metrics.csv
 EU,EU,Low-carbon industry,EU_ELECTROLYSER_GW,Installed electrolyser capacity,2024-12-31,2024,0.308,GW,actual,SRC056,ACER (EU Agency for the Cooperation of Energy Regulators),MM060,market_metrics.csv
 EU,EU,Low-carbon industry,EU_ELECTROLYSER_GW,EU electrolyser capacity target 2024,2024-12-31,2024,6.0,GW,target,SRC056,ACER (EU Agency for the Cooperation of Energy Regulators),MM148,market_metrics.csv
+EU,EU,Low-carbon industry,EU_ELECTROLYSER_GW,Installed electrolyser capacity,2025-12-31,2025,0.49,GW,actual,SRC151,ACER (EU Agency for the Cooperation of Energy Regulators),MM371,market_metrics.csv
 EU,EU,Low-carbon industry,EU_ELECTROLYSER_GW,EU electrolyser capacity target 2030,2030-12-31,2030,40.0,GW,target,SRC057,Clean Hydrogen Partnership / European Hydrogen Observatory,MM059,market_metrics.csv
 EU,EU,Renewable generation,EU_OFFSHORE_WIND_ADDED_GW,Offshore wind capacity added,2024-12-31,2024,1.7,GW,actual,SRC119,International Energy Agency (IEA),MM238,market_metrics.csv
 EU,EU,Renewable generation,EU_OFFSHORE_WIND_ADDED_GW,Offshore wind capacity added,2025-12-31,2025,1.0,GW,actual,SRC119,International Energy Agency (IEA),MM239,market_metrics.csv
@@ -41,7 +42,7 @@ EU,EU,Renewable generation,EU_RENEWABLE_SHARE_PCT,Renewables share of gross fina
 EU,EU,Renewable generation,EU_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2022-12-31,2022,23.003,percent,actual,SRC088,Eurostat,,eurostat_renewable_share.csv
 EU,EU,Renewable generation,EU_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2023-12-31,2023,24.579,percent,actual,SRC088,Eurostat,,eurostat_renewable_share.csv
 EU,EU,Renewable generation,EU_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2024-12-31,2024,25.241,percent,actual,SRC088,Eurostat,,eurostat_renewable_share.csv
-EU,EU,Renewable generation,EU_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2025-12-31,2025,26.2,percent,provisional,SRC088,Eurostat,,eurostat_renewable_share.csv
+EU,EU,Renewable generation,EU_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2025-12-31,2025,26.596,percent,actual,SRC088,Eurostat,,eurostat_renewable_share.csv
 EU,EU,Renewable generation,EU_RENEWABLE_SHARE_PCT,EU renewable share target 2030,2030-12-31,2030,42.5,percent,target,SRC008,Eurostat,MM056,market_metrics.csv
 EU,Europe,Renewable generation,OWID_FOSSIL_SHARE_ELEC,Fossil share of electricity generation,2000-12-31,2000,54.515,percent,actual,SRC075,Our World in Data,,owid_electricity_subset.csv
 EU,Europe,Renewable generation,OWID_FOSSIL_SHARE_ELEC,Fossil share of electricity generation,2001-12-31,2001,53.988,percent,actual,SRC075,Our World in Data,,owid_electricity_subset.csv

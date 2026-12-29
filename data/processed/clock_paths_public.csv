@@ -95,23 +95,23 @@ C02,Global,Global,Energy storage,"Energy storage capacity: COP29 pledge of 1,500
 C02,Global,Global,Energy storage,"Energy storage capacity: COP29 pledge of 1,500 GW by 2030","World: storage 1,500 GW",GW,compound,2043-12-31,2043,1500.0,1500.0,2030
 C02,Global,Global,Energy storage,"Energy storage capacity: COP29 pledge of 1,500 GW by 2030","World: storage 1,500 GW",GW,compound,2044-12-31,2044,1500.0,1500.0,2030
 C02,Global,Global,Energy storage,"Energy storage capacity: COP29 pledge of 1,500 GW by 2030","World: storage 1,500 GW",GW,compound,2045-12-31,2045,1500.0,1500.0,2030
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2025-12-31,2025,1840.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2026-12-31,2026,2016.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2027-12-31,2027,2192.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2028-12-31,2028,2368.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2029-12-31,2029,2544.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2030-12-31,2030,2720.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2031-12-31,2031,2896.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2032-12-31,2032,3072.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2033-12-31,2033,3248.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2034-12-31,2034,3424.0,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2026-11-30,2026,2066.97,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2026-12-31,2026,2081.302,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2027-12-31,2027,2250.046,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2028-12-31,2028,2418.79,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2029-12-31,2029,2587.534,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2030-12-31,2030,2756.279,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2031-12-31,2031,2925.023,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2032-12-31,2032,3093.767,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2033-12-31,2033,3262.511,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2034-12-31,2034,3431.256,3600.0,2035
 C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,needed,2035-12-31,2035,3600.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2025-12-31,2025,1840.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2026-12-31,2026,2270.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2027-12-31,2027,2700.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2028-12-31,2028,3130.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2029-12-31,2029,3560.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2030-12-31,2030,3600.0,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2026-11-30,2026,2066.97,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2026-12-31,2026,2092.715,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2027-12-31,2027,2395.845,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2028-12-31,2028,2698.975,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2029-12-31,2029,3002.105,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2030-12-31,2030,3305.235,3600.0,2035
 C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2031-12-31,2031,3600.0,3600.0,2035
 C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2032-12-31,2032,3600.0,3600.0,2035
 C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2033-12-31,2033,3600.0,3600.0,2035
@@ -127,11 +127,11 @@ C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035
 C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2043-12-31,2043,3600.0,3600.0,2035
 C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2044-12-31,2044,3600.0,3600.0,2035
 C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,straight line,2045-12-31,2045,3600.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,compound,2025-12-31,2025,1840.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,compound,2026-12-31,2026,2401.2,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,compound,2027-12-31,2027,3133.566,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,compound,2028-12-31,2028,3600.0,3600.0,2035
-C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,compound,2029-12-31,2029,3600.0,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,compound,2026-11-30,2026,2066.97,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,compound,2026-12-31,2026,2095.005,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,compound,2027-12-31,2027,2455.137,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,compound,2028-12-31,2028,2877.175,3600.0,2035
+C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,compound,2029-12-31,2029,3371.761,3600.0,2035
 C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,compound,2030-12-31,2030,3600.0,3600.0,2035
 C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,compound,2031-12-31,2031,3600.0,3600.0,2035
 C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,compound,2032-12-31,2032,3600.0,3600.0,2035
@@ -148,17 +148,17 @@ C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035
 C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,compound,2043-12-31,2043,3600.0,3600.0,2035
 C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,compound,2044-12-31,2044,3600.0,3600.0,2035
 C03,Global,China,Renewable generation,"Wind and solar capacity: 3,600 GW by 2035","China: wind and solar 3,600 GW",GW,compound,2045-12-31,2045,3600.0,3600.0,2035
-C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,needed,2025-12-31,2025,266.788,500.0,2030
-C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,needed,2026-12-31,2026,313.43,500.0,2030
-C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,needed,2027-12-31,2027,360.073,500.0,2030
-C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,needed,2028-12-31,2028,406.715,500.0,2030
-C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,needed,2029-12-31,2029,453.358,500.0,2030
+C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,needed,2026-11-30,2026,318.48,500.0,2030
+C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,needed,2026-12-31,2026,322.254,500.0,2030
+C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,needed,2027-12-31,2027,366.691,500.0,2030
+C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,needed,2028-12-31,2028,411.127,500.0,2030
+C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,needed,2029-12-31,2029,455.564,500.0,2030
 C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,needed,2030-12-31,2030,500.0,500.0,2030
-C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,straight line,2025-12-31,2025,266.788,500.0,2030
-C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,straight line,2026-12-31,2026,318.806,500.0,2030
-C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,straight line,2027-12-31,2027,370.824,500.0,2030
-C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,straight line,2028-12-31,2028,422.842,500.0,2030
-C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,straight line,2029-12-31,2029,474.86,500.0,2030
+C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,straight line,2026-11-30,2026,318.48,500.0,2030
+C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,straight line,2026-12-31,2026,323.214,500.0,2030
+C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,straight line,2027-12-31,2027,378.954,500.0,2030
+C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,straight line,2028-12-31,2028,434.694,500.0,2030
+C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,straight line,2029-12-31,2029,490.434,500.0,2030
 C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,straight line,2030-12-31,2030,500.0,500.0,2030
 C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,straight line,2031-12-31,2031,500.0,500.0,2030
 C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,straight line,2032-12-31,2032,500.0,500.0,2030
@@ -175,10 +175,10 @@ C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India:
 C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,straight line,2043-12-31,2043,500.0,500.0,2030
 C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,straight line,2044-12-31,2044,500.0,500.0,2030
 C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,straight line,2045-12-31,2045,500.0,500.0,2030
-C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,compound,2025-12-31,2025,266.788,500.0,2030
-C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,compound,2026-12-31,2026,330.951,500.0,2030
-C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,compound,2027-12-31,2027,410.544,500.0,2030
-C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,compound,2028-12-31,2028,500.0,500.0,2030
+C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,compound,2026-11-30,2026,318.48,500.0,2030
+C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,compound,2026-12-31,2026,323.726,500.0,2030
+C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,compound,2027-12-31,2027,392.388,500.0,2030
+C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,compound,2028-12-31,2028,475.613,500.0,2030
 C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,compound,2029-12-31,2029,500.0,500.0,2030
 C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,compound,2030-12-31,2030,500.0,500.0,2030
 C05,Global,India,Renewable generation,Non-fossil capacity: 500 GW by 2030,India: non-fossil 500 GW,GW,compound,2031-12-31,2031,500.0,500.0,2030
@@ -271,74 +271,71 @@ C07,Global,Africa,Renewable generation,Renewable capacity: 300 GW by 2030 (Nairo
 C07,Global,Africa,Renewable generation,Renewable capacity: 300 GW by 2030 (Nairobi Declaration),Africa: renewables 300 GW,GW,compound,2043-12-31,2043,300.0,300.0,2030
 C07,Global,Africa,Renewable generation,Renewable capacity: 300 GW by 2030 (Nairobi Declaration),Africa: renewables 300 GW,GW,compound,2044-12-31,2044,300.0,300.0,2030
 C07,Global,Africa,Renewable generation,Renewable capacity: 300 GW by 2030 (Nairobi Declaration),Africa: renewables 300 GW,GW,compound,2045-12-31,2045,300.0,300.0,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,needed,2025-12-31,2025,26.2,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,needed,2026-12-31,2026,29.46,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,needed,2027-12-31,2027,32.72,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,needed,2028-12-31,2028,35.98,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,needed,2029-12-31,2029,39.24,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,needed,2025-12-31,2025,26.6,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,needed,2026-12-31,2026,29.78,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,needed,2027-12-31,2027,32.96,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,needed,2028-12-31,2028,36.14,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,needed,2029-12-31,2029,39.32,42.5,2030
 C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,needed,2030-12-31,2030,42.5,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2025-12-31,2025,26.2,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2026-12-31,2026,27.266,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2027-12-31,2027,28.332,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2028-12-31,2028,29.398,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2029-12-31,2029,30.464,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2030-12-31,2030,31.53,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2031-12-31,2031,32.596,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2032-12-31,2032,33.662,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2033-12-31,2033,34.728,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2034-12-31,2034,35.794,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2035-12-31,2035,36.86,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2036-12-31,2036,37.926,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2037-12-31,2037,38.992,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2038-12-31,2038,40.058,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2039-12-31,2039,41.124,42.5,2030
-C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2040-12-31,2040,42.19,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2025-12-31,2025,26.6,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2026-12-31,2026,27.799,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2027-12-31,2027,28.998,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2028-12-31,2028,30.197,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2029-12-31,2029,31.396,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2030-12-31,2030,32.595,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2031-12-31,2031,33.794,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2032-12-31,2032,34.993,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2033-12-31,2033,36.192,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2034-12-31,2034,37.391,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2035-12-31,2035,38.59,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2036-12-31,2036,39.789,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2037-12-31,2037,40.988,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2038-12-31,2038,42.187,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2039-12-31,2039,42.5,42.5,2030
+C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2040-12-31,2040,42.5,42.5,2030
 C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2041-12-31,2041,42.5,42.5,2030
 C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2042-12-31,2042,42.5,42.5,2030
 C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2043-12-31,2043,42.5,42.5,2030
 C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2044-12-31,2044,42.5,42.5,2030
 C09,EU,EU,Renewable generation,Renewables share of energy: 42.5% by 2030,EU: 42.5% renewable energy,percent,straight line,2045-12-31,2045,42.5,42.5,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,needed,2024-12-31,2024,0.308,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,needed,2025-12-31,2025,6.923,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,needed,2026-12-31,2026,13.539,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,needed,2027-12-31,2027,20.154,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,needed,2028-12-31,2028,26.769,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,needed,2029-12-31,2029,33.385,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,needed,2025-12-31,2025,0.49,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,needed,2026-12-31,2026,8.392,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,needed,2027-12-31,2027,16.294,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,needed,2028-12-31,2028,24.196,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,needed,2029-12-31,2029,32.098,40.0,2030
 C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,needed,2030-12-31,2030,40.0,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2024-12-31,2024,0.308,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2025-12-31,2025,0.412,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2026-12-31,2026,0.516,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2027-12-31,2027,0.62,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2028-12-31,2028,0.724,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2029-12-31,2029,0.828,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2030-12-31,2030,0.932,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2031-12-31,2031,1.036,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2032-12-31,2032,1.14,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2033-12-31,2033,1.244,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2034-12-31,2034,1.348,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2035-12-31,2035,1.452,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2036-12-31,2036,1.556,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2037-12-31,2037,1.66,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2038-12-31,2038,1.764,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2039-12-31,2039,1.868,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2040-12-31,2040,1.972,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2041-12-31,2041,2.076,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2042-12-31,2042,2.18,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2043-12-31,2043,2.284,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2044-12-31,2044,2.388,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2045-12-31,2045,2.492,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2024-12-31,2024,0.308,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2025-12-31,2025,0.465,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2026-12-31,2026,0.702,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2027-12-31,2027,1.06,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2028-12-31,2028,1.601,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2029-12-31,2029,2.418,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2030-12-31,2030,3.651,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2031-12-31,2031,5.513,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2032-12-31,2032,8.325,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2033-12-31,2033,12.57,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2034-12-31,2034,18.981,40.0,2030
-C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2035-12-31,2035,28.661,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2025-12-31,2025,0.49,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2026-12-31,2026,0.672,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2027-12-31,2027,0.854,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2028-12-31,2028,1.036,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2029-12-31,2029,1.218,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2030-12-31,2030,1.4,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2031-12-31,2031,1.582,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2032-12-31,2032,1.764,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2033-12-31,2033,1.946,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2034-12-31,2034,2.128,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2035-12-31,2035,2.31,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2036-12-31,2036,2.492,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2037-12-31,2037,2.674,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2038-12-31,2038,2.856,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2039-12-31,2039,3.038,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2040-12-31,2040,3.22,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2041-12-31,2041,3.402,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2042-12-31,2042,3.584,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2043-12-31,2043,3.766,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2044-12-31,2044,3.948,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,straight line,2045-12-31,2045,4.13,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2025-12-31,2025,0.49,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2026-12-31,2026,0.78,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2027-12-31,2027,1.24,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2028-12-31,2028,1.973,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2029-12-31,2029,3.139,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2030-12-31,2030,4.994,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2031-12-31,2031,7.944,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2032-12-31,2032,12.639,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2033-12-31,2033,20.107,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2034-12-31,2034,31.988,40.0,2030
+C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2035-12-31,2035,40.0,40.0,2030
 C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2036-12-31,2036,40.0,40.0,2030
 C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2037-12-31,2037,40.0,40.0,2030
 C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2038-12-31,2038,40.0,40.0,2030
@@ -349,36 +346,34 @@ C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electroly
 C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2043-12-31,2043,40.0,40.0,2030
 C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2044-12-31,2044,40.0,40.0,2030
 C10,EU,EU,Low-carbon industry,Electrolyser capacity: 40 GW by 2030,EU: electrolysers 40 GW,GW,compound,2045-12-31,2045,40.0,40.0,2030
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2024-12-31,2024,0.308,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2025-12-31,2025,0.412,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2026-12-31,2026,0.516,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2027-12-31,2027,0.62,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2028-12-31,2028,0.724,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2029-12-31,2029,0.828,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2030-12-31,2030,0.932,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2031-12-31,2031,1.036,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2032-12-31,2032,1.14,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2033-12-31,2033,1.244,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2034-12-31,2034,1.348,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2035-12-31,2035,1.452,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2036-12-31,2036,1.556,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2037-12-31,2037,1.66,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2038-12-31,2038,1.764,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2039-12-31,2039,1.868,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2040-12-31,2040,1.972,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2041-12-31,2041,2.076,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2042-12-31,2042,2.18,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2043-12-31,2043,2.284,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2044-12-31,2044,2.388,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2045-12-31,2045,2.492,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2024-12-31,2024,0.308,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2025-12-31,2025,0.465,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2026-12-31,2026,0.702,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2027-12-31,2027,1.06,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2028-12-31,2028,1.601,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2029-12-31,2029,2.418,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2030-12-31,2030,3.651,6.0,2024
-C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2031-12-31,2031,5.513,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2025-12-31,2025,0.49,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2026-12-31,2026,0.672,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2027-12-31,2027,0.854,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2028-12-31,2028,1.036,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2029-12-31,2029,1.218,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2030-12-31,2030,1.4,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2031-12-31,2031,1.582,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2032-12-31,2032,1.764,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2033-12-31,2033,1.946,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2034-12-31,2034,2.128,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2035-12-31,2035,2.31,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2036-12-31,2036,2.492,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2037-12-31,2037,2.674,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2038-12-31,2038,2.856,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2039-12-31,2039,3.038,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2040-12-31,2040,3.22,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2041-12-31,2041,3.402,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2042-12-31,2042,3.584,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2043-12-31,2043,3.766,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2044-12-31,2044,3.948,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,straight line,2045-12-31,2045,4.13,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2025-12-31,2025,0.49,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2026-12-31,2026,0.78,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2027-12-31,2027,1.24,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2028-12-31,2028,1.973,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2029-12-31,2029,3.139,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2030-12-31,2030,4.994,6.0,2024
+C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2031-12-31,2031,6.0,6.0,2024
 C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2032-12-31,2032,6.0,6.0,2024
 C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2033-12-31,2033,6.0,6.0,2024
 C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2034-12-31,2034,6.0,6.0,2024
@@ -393,19 +388,19 @@ C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolys
 C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2043-12-31,2043,6.0,6.0,2024
 C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2044-12-31,2044,6.0,6.0,2024
 C11,EU,EU,Low-carbon industry,Electrolyser capacity: 6 GW by 2024,EU: electrolysers 6 GW,GW,compound,2045-12-31,2045,6.0,6.0,2024
-C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,needed,2025-12-31,2025,22.7,39.0,2030
-C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,needed,2026-12-31,2026,25.96,39.0,2030
-C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,needed,2027-12-31,2027,29.22,39.0,2030
-C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,needed,2028-12-31,2028,32.48,39.0,2030
-C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,needed,2029-12-31,2029,35.74,39.0,2030
+C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,needed,2025-12-31,2025,22.865,39.0,2030
+C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,needed,2026-12-31,2026,26.092,39.0,2030
+C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,needed,2027-12-31,2027,29.319,39.0,2030
+C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,needed,2028-12-31,2028,32.546,39.0,2030
+C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,needed,2029-12-31,2029,35.773,39.0,2030
 C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,needed,2030-12-31,2030,39.0,39.0,2030
-C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2025-12-31,2025,22.7,39.0,2030
-C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2026-12-31,2026,25.17,39.0,2030
-C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2027-12-31,2027,27.64,39.0,2030
-C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2028-12-31,2028,30.11,39.0,2030
-C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2029-12-31,2029,32.58,39.0,2030
-C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2030-12-31,2030,35.05,39.0,2030
-C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2031-12-31,2031,37.52,39.0,2030
+C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2025-12-31,2025,22.865,39.0,2030
+C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2026-12-31,2026,25.39,39.0,2030
+C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2027-12-31,2027,27.915,39.0,2030
+C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2028-12-31,2028,30.44,39.0,2030
+C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2029-12-31,2029,32.965,39.0,2030
+C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2030-12-31,2030,35.49,39.0,2030
+C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2031-12-31,2031,38.015,39.0,2030
 C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2032-12-31,2032,39.0,39.0,2030
 C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2033-12-31,2033,39.0,39.0,2030
 C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2034-12-31,2034,39.0,39.0,2030
@@ -420,22 +415,64 @@ C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39%
 C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2043-12-31,2043,39.0,39.0,2030
 C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2044-12-31,2044,39.0,39.0,2030
 C12,NL,Netherlands,Renewable generation,Renewables share of energy: at least 39% by 2030,Netherlands: 39% renewable energy,percent,straight line,2045-12-31,2045,39.0,39.0,2030
-C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2025-12-31,2025,2.1,110.0,2040
-C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2026-12-31,2026,9.293,110.0,2040
-C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2027-12-31,2027,16.487,110.0,2040
-C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2028-12-31,2028,23.68,110.0,2040
-C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2029-12-31,2029,30.873,110.0,2040
-C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2030-12-31,2030,38.067,110.0,2040
-C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2031-12-31,2031,45.26,110.0,2040
-C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2032-12-31,2032,52.453,110.0,2040
-C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2033-12-31,2033,59.647,110.0,2040
-C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2034-12-31,2034,66.84,110.0,2040
-C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2035-12-31,2035,74.033,110.0,2040
-C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2036-12-31,2036,81.227,110.0,2040
-C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2037-12-31,2037,88.42,110.0,2040
-C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2038-12-31,2038,95.613,110.0,2040
-C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2039-12-31,2039,102.807,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2025-12-31,2025,1.575,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2026-12-31,2026,8.803,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2027-12-31,2027,16.032,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2028-12-31,2028,23.26,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2029-12-31,2029,30.488,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2030-12-31,2030,37.717,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2031-12-31,2031,44.945,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2032-12-31,2032,52.173,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2033-12-31,2033,59.402,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2034-12-31,2034,66.63,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2035-12-31,2035,73.858,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2036-12-31,2036,81.087,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2037-12-31,2037,88.315,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2038-12-31,2038,95.543,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2039-12-31,2039,102.772,110.0,2040
 C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,needed,2040-12-31,2040,110.0,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2025-12-31,2025,1.575,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2026-12-31,2026,2.53,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2027-12-31,2027,3.485,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2028-12-31,2028,4.44,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2029-12-31,2029,5.395,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2030-12-31,2030,6.35,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2031-12-31,2031,7.305,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2032-12-31,2032,8.26,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2033-12-31,2033,9.215,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2034-12-31,2034,10.17,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2035-12-31,2035,11.125,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2036-12-31,2036,12.08,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2037-12-31,2037,13.035,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2038-12-31,2038,13.99,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2039-12-31,2039,14.945,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2040-12-31,2040,15.9,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2041-12-31,2041,16.855,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2042-12-31,2042,17.81,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2043-12-31,2043,18.765,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2044-12-31,2044,19.72,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,straight line,2045-12-31,2045,20.675,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2025-12-31,2025,1.575,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2026-12-31,2026,4.001,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2027-12-31,2027,10.164,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2028-12-31,2028,25.819,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2029-12-31,2029,65.587,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2030-12-31,2030,110.0,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2031-12-31,2031,110.0,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2032-12-31,2032,110.0,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2033-12-31,2033,110.0,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2034-12-31,2034,110.0,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2035-12-31,2035,110.0,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2036-12-31,2036,110.0,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2037-12-31,2037,110.0,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2038-12-31,2038,110.0,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2039-12-31,2039,110.0,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2040-12-31,2040,110.0,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2041-12-31,2041,110.0,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2042-12-31,2042,110.0,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2043-12-31,2043,110.0,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2044-12-31,2044,110.0,110.0,2040
+C13,NL,Netherlands,Energy storage,Battery storage: guide value of 110 GWh by 2040,Netherlands: batteries 110 GWh,GWh,compound,2045-12-31,2045,110.0,110.0,2040
 C14,NL,Netherlands,Renewable generation,"Offshore wind: 21 GW, the former objective for 2030",Netherlands: offshore wind 21 GW,GW,needed,2024-12-31,2024,4.747,21.0,2030
 C14,NL,Netherlands,Renewable generation,"Offshore wind: 21 GW, the former objective for 2030",Netherlands: offshore wind 21 GW,GW,needed,2025-12-31,2025,7.456,21.0,2030
 C14,NL,Netherlands,Renewable generation,"Offshore wind: 21 GW, the former objective for 2030",Netherlands: offshore wind 21 GW,GW,needed,2026-12-31,2026,10.165,21.0,2030
@@ -443,12 +480,11 @@ C14,NL,Netherlands,Renewable generation,"Offshore wind: 21 GW, the former object
 C14,NL,Netherlands,Renewable generation,"Offshore wind: 21 GW, the former objective for 2030",Netherlands: offshore wind 21 GW,GW,needed,2028-12-31,2028,15.582,21.0,2030
 C14,NL,Netherlands,Renewable generation,"Offshore wind: 21 GW, the former objective for 2030",Netherlands: offshore wind 21 GW,GW,needed,2029-12-31,2029,18.291,21.0,2030
 C14,NL,Netherlands,Renewable generation,"Offshore wind: 21 GW, the former objective for 2030",Netherlands: offshore wind 21 GW,GW,needed,2030-12-31,2030,21.0,21.0,2030
-C15,NL,Netherlands,System context,Greenhouse gas reduction: 55% by 2030,Netherlands: emissions -55%,percent,needed,2024-12-31,2024,37.0,55.0,2030
-C15,NL,Netherlands,System context,Greenhouse gas reduction: 55% by 2030,Netherlands: emissions -55%,percent,needed,2025-12-31,2025,40.0,55.0,2030
-C15,NL,Netherlands,System context,Greenhouse gas reduction: 55% by 2030,Netherlands: emissions -55%,percent,needed,2026-12-31,2026,43.0,55.0,2030
-C15,NL,Netherlands,System context,Greenhouse gas reduction: 55% by 2030,Netherlands: emissions -55%,percent,needed,2027-12-31,2027,46.0,55.0,2030
-C15,NL,Netherlands,System context,Greenhouse gas reduction: 55% by 2030,Netherlands: emissions -55%,percent,needed,2028-12-31,2028,49.0,55.0,2030
-C15,NL,Netherlands,System context,Greenhouse gas reduction: 55% by 2030,Netherlands: emissions -55%,percent,needed,2029-12-31,2029,52.0,55.0,2030
+C15,NL,Netherlands,System context,Greenhouse gas reduction: 55% by 2030,Netherlands: emissions -55%,percent,needed,2025-12-31,2025,36.0,55.0,2030
+C15,NL,Netherlands,System context,Greenhouse gas reduction: 55% by 2030,Netherlands: emissions -55%,percent,needed,2026-12-31,2026,39.8,55.0,2030
+C15,NL,Netherlands,System context,Greenhouse gas reduction: 55% by 2030,Netherlands: emissions -55%,percent,needed,2027-12-31,2027,43.6,55.0,2030
+C15,NL,Netherlands,System context,Greenhouse gas reduction: 55% by 2030,Netherlands: emissions -55%,percent,needed,2028-12-31,2028,47.4,55.0,2030
+C15,NL,Netherlands,System context,Greenhouse gas reduction: 55% by 2030,Netherlands: emissions -55%,percent,needed,2029-12-31,2029,51.2,55.0,2030
 C15,NL,Netherlands,System context,Greenhouse gas reduction: 55% by 2030,Netherlands: emissions -55%,percent,needed,2030-12-31,2030,55.0,55.0,2030
 C16,Global,Global,Low-carbon industry,Electrolysis capacity: 350 GW by 2030 in 1.5 C scenarios,World: electrolysers 350 GW,GW,needed,2025-12-31,2025,4.0,350.0,2030
 C16,Global,Global,Low-carbon industry,Electrolysis capacity: 350 GW by 2030 in 1.5 C scenarios,World: electrolysers 350 GW,GW,needed,2026-12-31,2026,73.2,350.0,2030
@@ -600,11 +636,11 @@ C19,EU,EU,Renewable generation,Offshore renewables: 86 to 89 GW by 2030 (member 
 C19,EU,EU,Renewable generation,Offshore renewables: 86 to 89 GW by 2030 (member states' goal of 2024),EU: offshore renewables 86 GW,GW,compound,2043-12-31,2043,86.0,86.0,2030
 C19,EU,EU,Renewable generation,Offshore renewables: 86 to 89 GW by 2030 (member states' goal of 2024),EU: offshore renewables 86 GW,GW,compound,2044-12-31,2044,86.0,86.0,2030
 C19,EU,EU,Renewable generation,Offshore renewables: 86 to 89 GW by 2030 (member states' goal of 2024),EU: offshore renewables 86 GW,GW,compound,2045-12-31,2045,86.0,86.0,2030
-C20,EU,EU,Carbon management,CO2 injection capacity: 50 Mt a year by 2030 (Net-Zero Industry Act),EU: CO2 storage 50 Mt a year,Mt CO2/yr,needed,2026-05-28,2026,0.025,50.0,2030
-C20,EU,EU,Carbon management,CO2 injection capacity: 50 Mt a year by 2030 (Net-Zero Industry Act),EU: CO2 storage 50 Mt a year,Mt CO2/yr,needed,2026-12-31,2026,6.492,50.0,2030
-C20,EU,EU,Carbon management,CO2 injection capacity: 50 Mt a year by 2030 (Net-Zero Industry Act),EU: CO2 storage 50 Mt a year,Mt CO2/yr,needed,2027-12-31,2027,17.369,50.0,2030
-C20,EU,EU,Carbon management,CO2 injection capacity: 50 Mt a year by 2030 (Net-Zero Industry Act),EU: CO2 storage 50 Mt a year,Mt CO2/yr,needed,2028-12-31,2028,28.246,50.0,2030
-C20,EU,EU,Carbon management,CO2 injection capacity: 50 Mt a year by 2030 (Net-Zero Industry Act),EU: CO2 storage 50 Mt a year,Mt CO2/yr,needed,2029-12-31,2029,39.123,50.0,2030
+C20,EU,EU,Carbon management,CO2 injection capacity: 50 Mt a year by 2030 (Net-Zero Industry Act),EU: CO2 storage 50 Mt a year,Mt CO2/yr,needed,2026-12-08,2026,0.425,50.0,2030
+C20,EU,EU,Carbon management,CO2 injection capacity: 50 Mt a year by 2030 (Net-Zero Industry Act),EU: CO2 storage 50 Mt a year,Mt CO2/yr,needed,2026-12-31,2026,1.194,50.0,2030
+C20,EU,EU,Carbon management,CO2 injection capacity: 50 Mt a year by 2030 (Net-Zero Industry Act),EU: CO2 storage 50 Mt a year,Mt CO2/yr,needed,2027-12-31,2027,13.395,50.0,2030
+C20,EU,EU,Carbon management,CO2 injection capacity: 50 Mt a year by 2030 (Net-Zero Industry Act),EU: CO2 storage 50 Mt a year,Mt CO2/yr,needed,2028-12-31,2028,25.597,50.0,2030
+C20,EU,EU,Carbon management,CO2 injection capacity: 50 Mt a year by 2030 (Net-Zero Industry Act),EU: CO2 storage 50 Mt a year,Mt CO2/yr,needed,2029-12-31,2029,37.798,50.0,2030
 C20,EU,EU,Carbon management,CO2 injection capacity: 50 Mt a year by 2030 (Net-Zero Industry Act),EU: CO2 storage 50 Mt a year,Mt CO2/yr,needed,2030-12-31,2030,50.0,50.0,2030
 C21,EU,Germany,Energy software,"Smart meters at half of all metering points by 2030 (minimum proposed by the Commission), Germany",Germany: smart meters 50%,percent,needed,2026-06-30,2026,5.9,50.0,2030
 C21,EU,Germany,Energy software,"Smart meters at half of all metering points by 2030 (minimum proposed by the Commission), Germany",Germany: smart meters 50%,percent,needed,2026-12-31,2026,10.836,50.0,2030

@@ -3,6 +3,7 @@ Global,Africa,Renewable generation,AFRICA_RENEWABLE_CAPACITY_GW,Renewable capaci
 Global,Africa,Renewable generation,AFRICA_RENEWABLE_CAPACITY_GW,Renewable capacity target 2030 (Nairobi Declaration),2030-12-31,2030,300.0,GW,target,SRC079,"African Union (Africa Climate Summit), via E3G",MM124,market_metrics.csv
 Global,China,Renewable generation,CHINA_WIND_SOLAR_GW,Wind and solar capacity,2024-07-31,2024,1206.0,GW,actual,SRC086,"National Energy Administration of China (NEA), via Huanqiu",MM139,market_metrics.csv
 Global,China,Renewable generation,CHINA_WIND_SOLAR_GW,Wind and solar capacity,2025-12-31,2025,1840.0,GW,actual,SRC059,National Energy Administration of China (NEA),MM110,market_metrics.csv
+Global,China,Renewable generation,CHINA_WIND_SOLAR_GW,Wind and solar capacity,2026-11-30,2026,2066.97,GW,actual,SRC152,National Energy Administration of China (NEA),MM372,market_metrics.csv
 Global,China,Renewable generation,CHINA_WIND_SOLAR_GW,Wind and solar capacity pledge for 2030 (made in 2020),2030-12-31,2030,1200.0,GW,target,SRC086,"National Energy Administration of China (NEA), via Huanqiu",MM140,market_metrics.csv
 Global,China,Renewable generation,CHINA_WIND_SOLAR_GW,Wind and solar capacity target 2035,2035-12-31,2035,3600.0,GW,target,SRC081,"Xinhua (state news agency), citing NEA",MM113,market_metrics.csv
 Global,Global,Renewable generation,GLOBAL_RENEWABLE_CAPACITY_GW,Total renewable power capacity,2025-12-31,2025,5155.0,GW,actual,SRC020,IRENA,MM013,market_metrics.csv
@@ -13,6 +14,7 @@ Global,Global,Energy storage,GLOBAL_STORAGE_GW,National 2030 storage targets (su
 Global,Global,Energy storage,GLOBAL_STORAGE_GW,Energy storage pledge (COP29),2030-12-31,2030,1500.0,GW,target,SRC050,Ember,MM103,market_metrics.csv
 Global,India,Renewable generation,INDIA_NONFOSSIL_GW,Non-fossil installed capacity,2025-01-20,2025,217.62,GW,actual,SRC087,"Ministry of New and Renewable Energy (India), via PIB",MM142,market_metrics.csv
 Global,India,Renewable generation,INDIA_NONFOSSIL_GW,Non-fossil installed capacity,2025-12-31,2025,266.788,GW,actual,SRC062,"Ministry of Power / Ministry of New and Renewable Energy (India, PIB)",MM141,market_metrics.csv
+Global,India,Renewable generation,INDIA_NONFOSSIL_GW,Non-fossil installed capacity,2026-11-30,2026,318.48,GW,actual,SRC154,"Ministry of New and Renewable Energy (India, PIB)",MM374,market_metrics.csv
 Global,India,Renewable generation,INDIA_NONFOSSIL_GW,Non-fossil capacity target 2030,2030-12-31,2030,500.0,GW,target,SRC062,"Ministry of Power / Ministry of New and Renewable Energy (India, PIB)",MM074,market_metrics.csv
 Global,Africa,Renewable generation,OWID_FOSSIL_SHARE_ELEC,Fossil share of electricity generation,2000-12-31,2000,79.482,percent,actual,SRC075,Our World in Data,,owid_electricity_subset.csv
 Global,Africa,Renewable generation,OWID_FOSSIL_SHARE_ELEC,Fossil share of electricity generation,2001-12-31,2001,79.536,percent,actual,SRC075,Our World in Data,,owid_electricity_subset.csv

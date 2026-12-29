@@ -6,8 +6,8 @@ Data sources to add (Data > New Data Source > Text file), both from `data/proces
 
 | Name in Tableau | File | Rows |
 |---|---|---|
-| `Metrics` | market_metrics_public.csv | 311 |
-| `Experts` | expert_outlooks_public.csv | 29 |
+| `Metrics` | market_metrics_public.csv | 324 |
+| `Experts` | expert_outlooks_public.csv | 32 |
 
 The clocks source of scene 1 (`transition_clocks_public.csv`) is used again in sheet 6a.
 
@@ -100,14 +100,14 @@ Check, rows per question:
 | Question | Rows |
 |---|---|
 | When is the target reached? | 9 |
-| How reliable are announcements? | 4 |
+| How reliable are announcements? | 6 |
 | How good were earlier expectations? | 3 |
 | How long do transitions take? | 3 |
 | Is the money following? | 3 |
 | Where does the present course lead? | 3 |
-| How fast can it go? | 2 |
+| How fast can it go? | 3 |
 | How long do projects take? | 2 |
-| Total | 29 |
+| Total | 32 |
 
 Eight rows are marked "abstract only".
 

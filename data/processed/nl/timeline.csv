@@ -15,7 +15,8 @@ NL,Netherlands,Low-carbon industry,NL_ELECTROLYSIS_AMBITION_GW,Electrolysis inte
 NL,Netherlands,Low-carbon industry,NL_ELECTROLYSIS_AMBITION_GW,Electrolysis capacity expected for 2030 after the 2025 revision,2030-12-31,2030,1.2,GW,forecast,SRC102,Rijksdienst voor Ondernemend Nederland (RVO),MM196,market_metrics.csv
 NL,Netherlands,Low-carbon industry,NL_ELECTROLYSIS_AMBITION_GW,Electrolysis ambition for 2030 in the national hydrogen strategy (low end),2030-12-31,2030,3.0,GW,target,SRC101,European Hydrogen Observatory (Clean Hydrogen Partnership),MM192,market_metrics.csv
 NL,Netherlands,Low-carbon industry,NL_ELECTROLYSIS_AMBITION_GW,Electrolysis ambition for 2035 after the 2025 revision (low end),2035-12-31,2035,3.0,GW,target,SRC102,Rijksdienst voor Ondernemend Nederland (RVO),MM194,market_metrics.csv
-NL,Netherlands,System context,NL_GHG_REDUCTION_PCT,Greenhouse gas reduction versus 1990,2024-12-31,2024,37.0,percent,actual,SRC055,CBS / RIVM,MM065,market_metrics.csv
+NL,Netherlands,System context,NL_GHG_REDUCTION_PCT,Greenhouse gas reduction versus 1990,2024-12-31,2024,36.0,percent,actual,SRC158,CBS / RIVM (Emissieregistratie),MM065,market_metrics.csv
+NL,Netherlands,System context,NL_GHG_REDUCTION_PCT,Greenhouse gas reduction versus 1990,2025-12-31,2025,36.0,percent,provisional,SRC158,CBS / RIVM (Emissieregistratie),MM380,market_metrics.csv
 NL,Netherlands,System context,NL_GHG_REDUCTION_PCT,"Projected greenhouse gas reduction 2030 versus 1990 (low end, baseline)",2030-12-31,2030,46.0,percent,forecast,SRC076,PBL Netherlands Environmental Assessment Agency,MM118,market_metrics.csv
 NL,Netherlands,System context,NL_GHG_REDUCTION_PCT,"Projected greenhouse gas reduction 2030 versus 1990 (high end, baseline)",2030-12-31,2030,53.0,percent,forecast,SRC076,PBL Netherlands Environmental Assessment Agency,MM119,market_metrics.csv
 NL,Netherlands,System context,NL_GHG_REDUCTION_PCT,Statutory greenhouse gas reduction target 2030 versus 1990,2030-12-31,2030,55.0,percent,target,SRC084,Raad van State (Advisory Division),MM120,market_metrics.csv
@@ -99,7 +100,7 @@ NL,Netherlands,Renewable generation,NL_RENEWABLE_SHARE_PCT,Renewables share of g
 NL,Netherlands,Renewable generation,NL_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2022-12-31,2022,15.291,percent,actual,SRC088,Eurostat,,eurostat_renewable_share.csv
 NL,Netherlands,Renewable generation,NL_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2023-12-31,2023,17.588,percent,actual,SRC088,Eurostat,,eurostat_renewable_share.csv
 NL,Netherlands,Renewable generation,NL_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2024-12-31,2024,20.18,percent,actual,SRC088,Eurostat,,eurostat_renewable_share.csv
-NL,Netherlands,Renewable generation,NL_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2025-12-31,2025,22.7,percent,provisional,SRC088,Eurostat,,eurostat_renewable_share.csv
+NL,Netherlands,Renewable generation,NL_RENEWABLE_SHARE_PCT,Renewables share of gross final energy consumption,2025-12-31,2025,22.865,percent,actual,SRC088,Eurostat,,eurostat_renewable_share.csv
 NL,Netherlands,Renewable generation,NL_RENEWABLE_SHARE_PCT,Expected renewable energy contribution 2030,2030-12-31,2030,39.0,percent,target,SRC084,Raad van State (Advisory Division),MM122,market_metrics.csv
 NL,Netherlands,Grid flexibility,NL_SMALL_CONNECTION_WEEKS,Average time to a new small-consumer grid connection,2022-12-31,2022,33.0,weeks,actual,SRC132,Netbeheer Nederland,MM314,market_metrics.csv
 NL,Netherlands,Grid flexibility,NL_SMALL_CONNECTION_WEEKS,Average time to a new small-consumer grid connection,2023-12-31,2023,39.0,weeks,actual,SRC132,Netbeheer Nederland,MM315,market_metrics.csv

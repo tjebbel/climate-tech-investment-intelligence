@@ -15,7 +15,7 @@ Zie de stappen in het gesprek van 27 december (werkblad `Clocks` uit `clocks_bui
 - Titel: **Most targets for 2030 arrive late**
 - Ondertitel: *Seven of the 22 clocks in the dataset, one of them on time. If the latest pace continues, when is the target reached? Not a forecast.*
 - Kleuren status: On time or early Teal 1F9E89, Late Lichtmagenta E3A0BE, Very late Magenta C4457A, No pace known Lichtgrijs D6D3D1; balk Lichtgrijs D6D3D1, doeljaar-streepje Donkergrijs 44403C.
-- Controle straight line / compound: op tijd 1 / 3, laat 2 / 1, zeer laat 4 / 3.
+- Controle straight line / compound: op tijd 1 / 3, laat 2 / 2, zeer laat 4 / 2.
 
 ## B. Fast and slow
 **Dashboardtitel:** Solar broke through its ceiling, wind did not
